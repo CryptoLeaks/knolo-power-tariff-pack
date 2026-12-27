@@ -1,0 +1,33 @@
+# Industrial Power Tariff Knowledge Pack
+
+A small, original Knolo Knowledge Image for agents comparing electricity offers for energy-intensive computing, including Bitcoin mining and AI infrastructure. It distinguishes contracted IT capacity from facility-meter energy, availability from utilization, and fixed obligations from variable electricity costs. All numbers are synthetic examples, not offers, customer records, investment recommendations or live market data.
+
+## Example
+1 MW IT capacity × 720 h × 95% availability × 80% utilization = 547,200 IT kWh. With 1.10 overhead, facility use is 601,920 kWh. At $0.04/kWh plus $8,000 fixed rent, monthly cost is $32,076.80, or about $0.05862 per IT kWh. The source skill also identifies information that an agent must obtain before attempting a commercial comparison.
+
+## Actual local test
+- Published runtime: CLI 6.2.13, Box 0.1.4, MCP 0.2.6, Core 6.2.7; Node 22.23.2.
+- V5 image built from the included skills-only original source in an isolated, network-disabled local environment; no memory, transcripts, or credentials were included.
+- Mounted a byte-identical copy in a separate local receiver and asked the actual MCP search: industrial power tariff. Two hits returned.
+- Portable receipt exported, verified and cited; the verifier rejected a one-byte-altered copy of the image.
+- Image SHA-256: ab7ea26b82dc8c18f6cb1a648da208bb1c162c08e0e789a7ce4904d0e6938fb5
+- State root: sha256-61e6ea9f843d29c20c31334355ab70d1dd8fc2fbd9c3bcb97b906f0a5397df3c
+- Receipt: qr_e45a83f3e8b14783a091c770
+- Receipt SHA-256: 86efc83aaa0d5d656bcf2cadeacf028ecef12e19728392b6456a22edf6b60422
+
+## Reproduce the evidence
+
+With the official CLI 6.2.13 installed in a clean local environment, run from this repository:
+
+    knolo verify skills.v5
+    knolo receipt verify power-tariff.receipt.json --pack skills.v5
+    knolo receipt cite power-tariff.receipt.json --pack skills.v5
+
+Expected: image verified, receipt ok=true, principal box:reader, record-and-replay, decision allow, matching SHA-256 and state root. The exact outputs are in verify.json and cite.json; query-result.json records the real MCP result, and tamper-result.txt records the negative test.
+
+For a fresh isolated build and mount, consult the official Knolo [pack/share/mount guide](https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/pack-share-mount.md) and [portable receipt guide](https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/receipt-bundle.md). The reproduction directory contains the actual test scripts from the isolated Linux run using a disposable /work mount and the pinned packages. They are evidence of the executed workflow, not a general-purpose installer. Do not run against a home directory or private agent data. A fresh build may have a different byte digest; the committed receipt verifies the committed image.
+
+A receipt proves retrieval integrity and authorization/replay, not commercial truth. Treat the example as synthetic and validate actual tariffs independently.
+
+## License and disclosure
+Apache-2.0; see LICENSE. Submitted by CryptoLeaks for Lane 3 of the Knolo Open-Source Challenge. OpenAI assisted with constructing, testing and documenting this synthetic pack. No customer material, private memory, credentials, or transcripts are included.
