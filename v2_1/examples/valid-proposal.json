@@ -1,0 +1,57 @@
+{
+  "decision": {
+    "metrics": {
+      "available_it_mw": "1.18181818",
+      "billed_kwh": "547200.000",
+      "effective_usd": "0.05474123",
+      "it_kwh": "547200.000",
+      "meter": "it",
+      "monthly_usd": "29954.40"
+    },
+    "offer": "BETA",
+    "reasons": [
+      "ALL_MODELED_GATES_PASSED"
+    ],
+    "revision": 1,
+    "status": "REVIEW"
+  },
+  "decision_digest": "634ff85d430e699f789d7e0b6e8be560ab25a15ea0112a6b12815f471a092e14",
+  "pins": {
+    "capacity": {
+      "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+      "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067",
+      "receipt_id": "qr_de03fc868a244eb5b7811dcf",
+      "receipt_sha256": "f96a80f1672488d8c409eab57dc2d4be00232748532a2de25a36269e8c1e3fde",
+      "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66"
+    },
+    "commercial": {
+      "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+      "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02",
+      "receipt_id": "qr_d947dee69a964ef7820f64ef",
+      "receipt_sha256": "c5ed048576678691c0fa1cd1c36586705c0f337176134c5a178b823661891cf8",
+      "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e"
+    },
+    "evidence": {
+      "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+      "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1",
+      "receipt_id": "qr_4bd081999aa5454a8b649172",
+      "receipt_sha256": "7e448b412dadfc893766d76ab1ef86ad18e22c19302164709b4b2b6428943f52",
+      "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a"
+    }
+  },
+  "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+  "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+  "request": {
+    "as_of": "2026-12-31",
+    "availability": "0.95",
+    "horizon_months": 36,
+    "hours": 720,
+    "it_mw": "1",
+    "max_effective_usd": "0.06",
+    "service_from": "2027-01-01",
+    "service_until": "2030-01-01",
+    "utilization": "0.8"
+  },
+  "schema": "power-passport-review-v2",
+  "slug": "beta-r1"
+}

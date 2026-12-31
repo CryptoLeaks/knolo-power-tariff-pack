@@ -1,0 +1,11 @@
+{
+  "as_of": "2026-12-31",
+  "service_from": "2027-01-01",
+  "service_until": "2030-01-01",
+  "it_mw": "1",
+  "hours": 720,
+  "availability": "0.95",
+  "utilization": "0.8",
+  "max_effective_usd": "0.06",
+  "horizon_months": 36
+}

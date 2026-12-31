@@ -1,0 +1,6 @@
+{"business_status": "REVIEW", "decision_digest": "634ff85d430e699f789d7e0b6e8be560ab25a15ea0112a6b12815f471a092e14", "reason": "EXACT_INDEPENDENT_REPLAY_MATCH", "verdict": "ACCEPT"}
+valid-proposal exit=0
+{"reason": "CLAIM_DIGEST_MISMATCH", "verdict": "REJECT"}
+wrong-type-same-digest exit=2
+{"first_difference": "/decision/metrics/effective_usd", "reason": "INDEPENDENT_DECISION_MISMATCH", "verdict": "REJECT"}
+wrong-price-rehashed exit=2

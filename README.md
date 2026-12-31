@@ -35,3 +35,8 @@ Apache-2.0; see LICENSE. Submitted by CryptoLeaks for Lane 3 of the Knolo Open-S
 ## V2 upgrade: Power Passport
 
 [Power Passport, the Evidence-to-Decision Engine](v2/README.md) extends this same Lane 3 entry with three separately mounted knowledge images, twelve actual Knolo query receipts, independent decision verification and six offline judge scenarios. [Open the offline demo source](v2/demo/index.html) or download it and open locally. The original V1 image and receipt above remain unchanged. All offers are fictional and all tests are local.
+
+## 2.1 upgrade: independent agent claim gate
+[Power Passport 2.1](v2_1/README.md) adds a strict executable agent-facing
+validation boundary, catches two reproduced V2 comparison defects, and includes
+a fresh 12-query MCP replay report. V1 and V2 files remain unchanged.
