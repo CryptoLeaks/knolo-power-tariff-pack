@@ -1,0 +1,501 @@
+{
+  "checks": [
+    {
+      "image_id": "capacity",
+      "object_bytes": 648,
+      "object_id": "sha256-3c981f0ccecc4c2bfb1360448f1f83d6c606b94c0a9e9c451745664200a56ecc",
+      "receipt_range": [
+        0,
+        648
+      ],
+      "record_id": "alpha-r1",
+      "record_range": [
+        151,
+        318
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "capacity",
+      "object_bytes": 647,
+      "object_id": "sha256-1b5c815e2935aa20928719208b32c9af442fe787369d019c0a80e00278f48ee6",
+      "receipt_range": [
+        0,
+        647
+      ],
+      "record_id": "alpha-r2",
+      "record_range": [
+        151,
+        317
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "capacity",
+      "object_bytes": 644,
+      "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067",
+      "receipt_range": [
+        0,
+        644
+      ],
+      "record_id": "beta-r1",
+      "record_range": [
+        149,
+        314
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "capacity",
+      "object_bytes": 647,
+      "object_id": "sha256-60baa77d7fa209d03b6a498bde182d9da33361959913cd6dded6823ffecad5fa",
+      "receipt_range": [
+        0,
+        647
+      ],
+      "record_id": "gamma-r1",
+      "record_range": [
+        151,
+        317
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "commercial",
+      "object_bytes": 698,
+      "object_id": "sha256-42018e1715158e81a2459944b7706b06e6a482eafc8eaa36f30b5425474cf717",
+      "receipt_range": [
+        0,
+        698
+      ],
+      "record_id": "alpha-r1",
+      "record_range": [
+        153,
+        338
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "commercial",
+      "object_bytes": 698,
+      "object_id": "sha256-71c49c3711b9474ca59a7f3b711364385902fd3df51c80eb6770d4c66a9ecf38",
+      "receipt_range": [
+        0,
+        698
+      ],
+      "record_id": "alpha-r2",
+      "record_range": [
+        153,
+        338
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "commercial",
+      "object_bytes": 689,
+      "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02",
+      "receipt_range": [
+        0,
+        689
+      ],
+      "record_id": "beta-r1",
+      "record_range": [
+        151,
+        329
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "commercial",
+      "object_bytes": 705,
+      "object_id": "sha256-5f7e3d05aaf71551f1f8af4073c06a98b10db253eef0bd68d8219022eafe4ed0",
+      "receipt_range": [
+        0,
+        705
+      ],
+      "record_id": "gamma-r1",
+      "record_range": [
+        153,
+        345
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "evidence",
+      "object_bytes": 650,
+      "object_id": "sha256-7d21a18d8b36f7fe391d9f494e9148e1bebc1221f5e856a9ff801f358c207ab0",
+      "receipt_range": [
+        0,
+        650
+      ],
+      "record_id": "alpha-r1",
+      "record_range": [
+        151,
+        307
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "evidence",
+      "object_bytes": 649,
+      "object_id": "sha256-56beb4aa9c196341319e627481a85b295dfa135d62cc9a4f5d3b531ceef1644c",
+      "receipt_range": [
+        0,
+        649
+      ],
+      "record_id": "alpha-r2",
+      "record_range": [
+        151,
+        306
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "evidence",
+      "object_bytes": 645,
+      "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1",
+      "receipt_range": [
+        0,
+        645
+      ],
+      "record_id": "beta-r1",
+      "record_range": [
+        149,
+        302
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "evidence",
+      "object_bytes": 649,
+      "object_id": "sha256-f4304504fec6343f2b7f3e09ef1d8447457cbdb2d2103512e62ace03a741d764",
+      "receipt_range": [
+        0,
+        649
+      ],
+      "record_id": "gamma-r1",
+      "record_range": [
+        151,
+        306
+      ],
+      "release": "v2"
+    },
+    {
+      "image_id": "portfolio",
+      "object_bytes": 441,
+      "object_id": "sha256-94ad0d26c4ff8808b0510ac0437fcf6096e0a0ccd3a95451e5c3b4f792ea060a",
+      "receipt_range": [
+        0,
+        441
+      ],
+      "record_id": "a-r1",
+      "record_range": [
+        75,
+        317
+      ],
+      "release": "v2_2"
+    },
+    {
+      "image_id": "portfolio",
+      "object_bytes": 442,
+      "object_id": "sha256-d0a7139334ec1169db428565fb3b4e7f8d2516708808a38d989bd646f9fc02b0",
+      "receipt_range": [
+        0,
+        442
+      ],
+      "record_id": "b-r1",
+      "record_range": [
+        75,
+        318
+      ],
+      "release": "v2_2"
+    },
+    {
+      "image_id": "portfolio",
+      "object_bytes": 442,
+      "object_id": "sha256-80cc7be904a546696f4529cc1439e0a012f5b4113a8833ba882aa2e03c22279b",
+      "receipt_range": [
+        0,
+        442
+      ],
+      "record_id": "c-r1",
+      "record_range": [
+        75,
+        318
+      ],
+      "release": "v2_2"
+    },
+    {
+      "image_id": "portfolio",
+      "object_bytes": 524,
+      "object_id": "sha256-dc9879c435dd3bd655c1beb82d1192d8e55282af77e78c39bd91756b7a8d6354",
+      "receipt_range": [
+        0,
+        524
+      ],
+      "record_id": "east",
+      "record_range": [
+        75,
+        400
+      ],
+      "release": "v2_2"
+    },
+    {
+      "image_id": "portfolio",
+      "object_bytes": 441,
+      "object_id": "sha256-12dae5f0417a27b074f4ba99189979e4c545c2a47c32b83b90dab173598aed5a",
+      "receipt_range": [
+        0,
+        441
+      ],
+      "record_id": "registry",
+      "record_range": [
+        83,
+        317
+      ],
+      "release": "v2_2"
+    },
+    {
+      "image_id": "portfolio",
+      "object_bytes": 423,
+      "object_id": "sha256-d146c33c55e0b574d282a6e23b37503c1124b08e4f4b2c48b7b97af2ee0d7f85",
+      "receipt_range": [
+        0,
+        423
+      ],
+      "record_id": "west",
+      "record_range": [
+        75,
+        299
+      ],
+      "release": "v2_2"
+    },
+    {
+      "image_id": "authority",
+      "object_bytes": 418,
+      "object_id": "sha256-f34b9dac3ab89a7a697497978956f28d2e158c93aa76a1614e5eb67d59158f79",
+      "receipt_range": [
+        0,
+        418
+      ],
+      "record_id": "east-control",
+      "record_range": [
+        91,
+        329
+      ],
+      "release": "v2_3"
+    },
+    {
+      "image_id": "authority",
+      "object_bytes": 407,
+      "object_id": "sha256-006a928bf15435c4cc26c11a02806cbf27d1aa472f9a661e1cbc8fcd0fc0b297",
+      "receipt_range": [
+        0,
+        407
+      ],
+      "record_id": "east-land",
+      "record_range": [
+        85,
+        318
+      ],
+      "release": "v2_3"
+    },
+    {
+      "image_id": "authority",
+      "object_bytes": 458,
+      "object_id": "sha256-ac5c38f21c1538aa3a94870771fd25d870efe5072cd4a7bb7ee782f590a924a6",
+      "receipt_range": [
+        0,
+        458
+      ],
+      "record_id": "east-utility",
+      "record_range": [
+        91,
+        369
+      ],
+      "release": "v2_3"
+    },
+    {
+      "image_id": "authority",
+      "object_bytes": 419,
+      "object_id": "sha256-19e30e6313555e65be11263881e45aeaccc38dfb15db40e00fcd4253c7a7a5b1",
+      "receipt_range": [
+        0,
+        419
+      ],
+      "record_id": "west-control",
+      "record_range": [
+        91,
+        330
+      ],
+      "release": "v2_3"
+    },
+    {
+      "image_id": "authority",
+      "object_bytes": 407,
+      "object_id": "sha256-2babde857f31b5a5287919bd69975359a474c86024ecfa7a4bd7f0f1c43ca8c9",
+      "receipt_range": [
+        0,
+        407
+      ],
+      "record_id": "west-land",
+      "record_range": [
+        85,
+        318
+      ],
+      "release": "v2_3"
+    },
+    {
+      "image_id": "authority",
+      "object_bytes": 458,
+      "object_id": "sha256-031dfe8d6ad76daa007766339bf8eb81f4bafdb1f1b63fca046c85699c11b10f",
+      "receipt_range": [
+        0,
+        458
+      ],
+      "record_id": "west-utility",
+      "record_range": [
+        91,
+        369
+      ],
+      "release": "v2_3"
+    },
+    {
+      "image_id": "temporal-rights",
+      "object_bytes": 423,
+      "object_id": "sha256-8a681f44230eb0fe1bc63b9c3bfe71b4f71b3b24566dc02368697becc35d474f",
+      "receipt_range": [
+        0,
+        423
+      ],
+      "record_id": "east-control",
+      "record_range": [
+        97,
+        334
+      ],
+      "release": "v2_4"
+    },
+    {
+      "image_id": "temporal-rights",
+      "object_bytes": 413,
+      "object_id": "sha256-8575ac805cf65ce64cc294f2bf8cc78638db67c4143e73f323d9ce306783ba46",
+      "receipt_range": [
+        0,
+        413
+      ],
+      "record_id": "east-land",
+      "record_range": [
+        91,
+        324
+      ],
+      "release": "v2_4"
+    },
+    {
+      "image_id": "temporal-rights",
+      "object_bytes": 464,
+      "object_id": "sha256-d044138c6f367fdbb1c1f26b7d8b2c4e9ab093475c73464f194132209e358780",
+      "receipt_range": [
+        0,
+        464
+      ],
+      "record_id": "east-utility",
+      "record_range": [
+        97,
+        375
+      ],
+      "release": "v2_4"
+    },
+    {
+      "image_id": "temporal-rights",
+      "object_bytes": 425,
+      "object_id": "sha256-a0c77603cd265be8894271c1d841dda6f0c5170e5914ed5cbd80ca0fec998d76",
+      "receipt_range": [
+        0,
+        425
+      ],
+      "record_id": "west-control",
+      "record_range": [
+        97,
+        336
+      ],
+      "release": "v2_4"
+    },
+    {
+      "image_id": "temporal-rights",
+      "object_bytes": 413,
+      "object_id": "sha256-487ab48c3240841d91c1a39a7bd3ef54aed4770127341dfa748bb2b7996029b2",
+      "receipt_range": [
+        0,
+        413
+      ],
+      "record_id": "west-land",
+      "record_range": [
+        91,
+        324
+      ],
+      "release": "v2_4"
+    },
+    {
+      "image_id": "temporal-rights",
+      "object_bytes": 464,
+      "object_id": "sha256-4d17ff269d7168fe17156b4ab941952039287924da53e853f4b4cfd560e5c016",
+      "receipt_range": [
+        0,
+        464
+      ],
+      "record_id": "west-utility",
+      "record_range": [
+        97,
+        375
+      ],
+      "release": "v2_4"
+    },
+    {
+      "image_id": "commercial-schedule",
+      "object_bytes": 615,
+      "object_id": "sha256-be102a162a108e5522ae61589c45c388124e2dca906adbb637bad3517f68975c",
+      "receipt_range": [
+        0,
+        615
+      ],
+      "record_id": "a-r1-price",
+      "record_range": [
+        97,
+        422
+      ],
+      "release": "v2_5"
+    },
+    {
+      "image_id": "commercial-schedule",
+      "object_bytes": 607,
+      "object_id": "sha256-b3b6c8116dc2be95d7ec9e9bc5ab353f6618fdbc88bb288e05a1e6b65016b6da",
+      "receipt_range": [
+        0,
+        607
+      ],
+      "record_id": "b-r1-price",
+      "record_range": [
+        97,
+        414
+      ],
+      "release": "v2_5"
+    },
+    {
+      "image_id": "commercial-schedule",
+      "object_bytes": 612,
+      "object_id": "sha256-278636fd956e7b11c43a1925447b306514e8c8efb42734406a218beafcea6d25",
+      "receipt_range": [
+        0,
+        612
+      ],
+      "record_id": "c-r1-price",
+      "record_range": [
+        97,
+        419
+      ],
+      "release": "v2_5"
+    }
+  ],
+  "records": 33,
+  "status": "PASS"
+}

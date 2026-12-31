@@ -1,0 +1,46 @@
+[
+  {
+    "actual_replay": true,
+    "case": "short",
+    "image_sha256": "79a5a3e3889614bcd88c1533554591261ed7eebabbaa6bcb1ec975b29aef732f",
+    "object_id": "sha256-cde09385be617c1e8254d66ebfb2c9f88bc3564887b3735ed1166ac57c14ed2a",
+    "old_check_passed": true,
+    "receipt_byte_range": [
+      0,
+      212
+    ],
+    "receipt_id": "qr_4d1f69d6b2d440db9a967b74",
+    "receipt_sha256": "3933cbc9c374ae32a226b5efafef27d0671afa08211cee78dda0abf1223cb1d4",
+    "record_byte_range": [
+      83,
+      212
+    ],
+    "record_character_range": [
+      83,
+      194
+    ],
+    "strict": "PASS"
+  },
+  {
+    "actual_replay": true,
+    "case": "long",
+    "image_sha256": "61fd29918c0dcfef011c6467057e30728d9bdfc83472920ac5e7897a18377911",
+    "object_id": "sha256-b007d1b7a9b834a721c4f888731a34cde8a0ea20c54758ef1997632754a7c1d1",
+    "old_check_passed": true,
+    "receipt_byte_range": [
+      0,
+      1599
+    ],
+    "receipt_id": "qr_28d7793865284c879b0300b8",
+    "receipt_sha256": "dc3aa33bfcccb869fd0380269a8d4572a5ab0fe7e7637ece910661505e7311a2",
+    "record_byte_range": [
+      82,
+      2338
+    ],
+    "record_character_range": [
+      82,
+      1258
+    ],
+    "strict": "RECORD_OUTSIDE_CITED_BYTES"
+  }
+]

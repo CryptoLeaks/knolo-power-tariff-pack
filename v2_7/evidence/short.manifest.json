@@ -1,0 +1,15 @@
+{
+  "image_sha256": "79a5a3e3889614bcd88c1533554591261ed7eebabbaa6bcb1ec975b29aef732f",
+  "object_id": "sha256-cde09385be617c1e8254d66ebfb2c9f88bc3564887b3735ed1166ac57c14ed2a",
+  "query": "passport-utf8-bounds-short",
+  "receipt_id": "qr_4d1f69d6b2d440db9a967b74",
+  "receipt_sha256": "3933cbc9c374ae32a226b5efafef27d0671afa08211cee78dda0abf1223cb1d4",
+  "record": {
+    "currency": "USD",
+    "id": "synthetic-complete",
+    "note": "طاقة صناعية 北京电力",
+    "permission": false,
+    "rate": "0.040"
+  },
+  "state_root": "sha256-5dfd944e4de0b8af067af3848dc88a7b1909344011cf420b8a472d79f751c34c"
+}

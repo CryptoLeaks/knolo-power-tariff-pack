@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 144,
+      "excerpt": "source: skills/synthetic/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-utf8-bounds-short\ndescription: Synthetic industrial evidence range.\n---",
+      "imageId": "utf8-scope",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-3c975077fcb4c3a2ebdc58d223766f5151452d22f391c00801d12f90e5c21c72",
+      "planRoot": "sha256-cc4ba292be51f04eca5952e2fb4127a98c8c4055d89f6b72655a435c9d5ff77c",
+      "receiptId": "qr_4d1f69d6b2d440db9a967b74",
+      "resultRoot": "sha256-72f0f0ce5c1fd0c50f42c68aead4544e6df3ea3c68b21b93d12baaf24f8eb4cd",
+      "start": 0,
+      "stateRoot": "sha256-5dfd944e4de0b8af067af3848dc88a7b1909344011cf420b8a472d79f751c34c"
+    },
+    {
+      "end": 212,
+      "excerpt": "source: skills/synthetic/SKILL.md\nlocator: lines 5-7\n\n# passport-utf8-bounds-short\nRECORD {\"id\":\"synthetic-complete\",\"currency\":\"USD\",\"note\":\"طاقة صناعية 北京电力\",\"rate\":\"0.040\",\"permission\":false}",
+      "imageId": "utf8-scope",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-cde09385be617c1e8254d66ebfb2c9f88bc3564887b3735ed1166ac57c14ed2a",
+      "planRoot": "sha256-cc4ba292be51f04eca5952e2fb4127a98c8c4055d89f6b72655a435c9d5ff77c",
+      "receiptId": "qr_4d1f69d6b2d440db9a967b74",
+      "resultRoot": "sha256-72f0f0ce5c1fd0c50f42c68aead4544e6df3ea3c68b21b93d12baaf24f8eb4cd",
+      "start": 0,
+      "stateRoot": "sha256-5dfd944e4de0b8af067af3848dc88a7b1909344011cf420b8a472d79f751c34c"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "utf8-scope",
+      "match": "all",
+      "planRoot": "sha256-cc4ba292be51f04eca5952e2fb4127a98c8c4055d89f6b72655a435c9d5ff77c",
+      "receiptId": "qr_4d1f69d6b2d440db9a967b74",
+      "resultRoot": "sha256-72f0f0ce5c1fd0c50f42c68aead4544e6df3ea3c68b21b93d12baaf24f8eb4cd",
+      "stateRoot": "sha256-5dfd944e4de0b8af067af3848dc88a7b1909344011cf420b8a472d79f751c34c"
+    }
+  ],
+  "version": 1
+}

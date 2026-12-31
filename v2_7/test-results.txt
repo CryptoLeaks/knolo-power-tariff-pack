@@ -1,0 +1,7 @@
+2026-12-31 local isolated Linux, public parent aa6f7f6dfc809eb715f46f51acded0a7ad4098b2.
+PASS: complete `bash v2_6/reproduce.sh`, including all 127 previous Python tests, both Node DOM harnesses, 215 archived SHA-256 checks, 21 fresh local MCP queries, and prior CLI acceptance/rejection examples (exit 0). No actual browser presentation test.
+PASS: `python -m unittest discover -s v2_7/tests` 15 tests, including actual saved positive/negative replay receipts, input/UTF-8 and manifest-failure tests (exit 0).
+PASS: `python v2_7/range_guard.py --check` on 33 archived V5 records, verified with actual pinned CLI replay/cite and exact raw object bytes (exit 0).
+PASS: fresh `python v2_7/probe.py --out v2_7/evidence` real local MCP and actual receipt verify/cite for two original synthetic bilingual industrial records. Both replay-verify; strict check accepts complete [0,212) and refuses truncated [0,1599) vs complete record [82,2338). Legacy character comparison passes both, reproducing the incorrect boundary assumption.
+PASS: strict guarded commercial reference independently recomputed five existing examples with exact envelopes matching V2.5; rejected both rehashed false claims. No business decision changed, no new real customer material or purchasing authority.
+All prior tracked paths unchanged except root README's new V2.7 link. The V2.7 script composes the prior and new tested commands; results above are from the individual runs, not a claim of a separate full-script rerun or browser test.

@@ -65,3 +65,7 @@ See [Power Passport 2.3](v2_3/README.md): physical feasibility does not establis
 ### Reviewer exhibit — cross-version integrity and trace walkthrough
 
 [Open the reviewer guide](v2_6/README.md), then open `v2_6/review/index.html` locally. Compare five receipt-bound commercial decisions, inspect fifteen evidence pointers, and examine two real recorded rejected claims. The dependency-free `python v2_6/review_data.py --check` verifies 215 existing artifact hashes and exact generated exhibit consistency; `bash v2_6/reproduce.sh` runs the full real local QA. Browser presentation is recorded evidence, not live proof. All earlier packs and artifacts are preserved.
+
+### Power Passport V2.7 — exact citation byte coverage
+
+[V2.7](v2_7/README.md) reproduces a real replay-verified but incomplete multilingual industrial record: an old character-index check accepts the 1,599-byte citation although the record ends at byte 2,338. The strict UTF-8 byte-range guard rejects it, accepts the complete control, and independently checks the 33 previously saved records. The hardened commercial decision CLI consumes only complete cited records; earlier images, receipts and models remain unchanged. Reproduce with `bash v2_7/reproduce.sh`.
