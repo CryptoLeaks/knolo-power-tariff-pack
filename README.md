@@ -40,3 +40,12 @@ Apache-2.0; see LICENSE. Submitted by CryptoLeaks for Lane 3 of the Knolo Open-S
 [Power Passport 2.1](v2_1/README.md) adds a strict executable agent-facing
 validation boundary, catches two reproduced V2 comparison defects, and includes
 a fresh 12-query MCP replay report. V1 and V2 files remain unchanged.
+
+## 2.2 upgrade: shared capacity and multi-offer allocation
+
+[Power Passport 2.2](v2_2/README.md) shows why independently qualified offers
+can jointly overcommit the same facility across overlapping service windows,
+and returns an exact lowest-modeled-cost feasible alternative when one exists.
+Six new receipt-bound portfolio records, 21 tests (including 240 independent
+day-grid oracle scenarios), and an end-to-end CLI claim rejection demo.
+Every previous release remains available unchanged.

@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 138,
+      "excerpt": "source: skills/west/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-portfolio-west\ndescription: Fictional portfolio decision evidence.\n---",
+      "imageId": "portfolio",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-4e18f2e86e5fe5427e9392d1afb8ca078bc239244fdc0b5dc974946be6862500",
+      "planRoot": "sha256-8efeaf45b2b7b62c3a99945da02554ae0ca4fe68637b84add135522b64d2826d",
+      "receiptId": "qr_ccf1e5be4ef7473fa7ce66c7",
+      "resultRoot": "sha256-772ea79df4974c8cf730974639383490c4140001c95ce899679dc5ea34ac01ca",
+      "start": 0,
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    },
+    {
+      "end": 423,
+      "excerpt": "source: skills/west/SKILL.md\nlocator: lines 5-8\n\n# passport-portfolio-west\nRECORD {\"confirmed\":true,\"expires\":\"2027-01-08\",\"id\":\"west\",\"intervals\":[{\"committed_mw\":\"0.3\",\"from\":\"2027-01-01\",\"gross_mw\":\"2.0\",\"reserved_mw\":\"0.2\",\"until\":\"2027-02-01\"}],\"issued\":\"2026-12-30\",\"kind\":\"pool\",\"revision\":1}\nSynthetic demonstration only. All intervals are half-open UTC calendar dates. Pool facility power is shared between offers.",
+      "imageId": "portfolio",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-d146c33c55e0b574d282a6e23b37503c1124b08e4f4b2c48b7b97af2ee0d7f85",
+      "planRoot": "sha256-8efeaf45b2b7b62c3a99945da02554ae0ca4fe68637b84add135522b64d2826d",
+      "receiptId": "qr_ccf1e5be4ef7473fa7ce66c7",
+      "resultRoot": "sha256-772ea79df4974c8cf730974639383490c4140001c95ce899679dc5ea34ac01ca",
+      "start": 0,
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "portfolio",
+      "match": "all",
+      "planRoot": "sha256-8efeaf45b2b7b62c3a99945da02554ae0ca4fe68637b84add135522b64d2826d",
+      "receiptId": "qr_ccf1e5be4ef7473fa7ce66c7",
+      "resultRoot": "sha256-772ea79df4974c8cf730974639383490c4140001c95ce899679dc5ea34ac01ca",
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    }
+  ],
+  "version": 1
+}

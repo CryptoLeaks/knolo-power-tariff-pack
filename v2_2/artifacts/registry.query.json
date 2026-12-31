@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 146,
+      "excerpt": "source: skills/registry/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-portfolio-registry\ndescription: Fictional portfolio decision evidence.\n---",
+      "imageId": "portfolio",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-1082141c53056122c3549439f14d862f8b59506d8f01b0b812f147d8204e71fd",
+      "planRoot": "sha256-5784b1378e06aded05e298b3aa28ce1eb955e1d7947fcd84396ec4dd6d736b08",
+      "receiptId": "qr_303f24d0ec404ba4a5eb2634",
+      "resultRoot": "sha256-82dd4b4f3a4c4af8188be9f0e7be4dbf2273670009b5bc027f7bd310c6e4ab54",
+      "start": 0,
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    },
+    {
+      "end": 441,
+      "excerpt": "source: skills/registry/SKILL.md\nlocator: lines 5-8\n\n# passport-portfolio-registry\nRECORD {\"confirmed\":true,\"expires\":\"2027-01-08\",\"id\":\"portfolio-jan-r1\",\"issued\":\"2026-12-30\",\"kind\":\"registry\",\"offers\":[\"a-r1\",\"b-r1\",\"c-r1\"],\"pools\":[\"east\",\"west\"],\"ready_from\":\"2027-01-01\",\"ready_until\":\"2027-02-01\",\"revision\":1}\nSynthetic demonstration only. All intervals are half-open UTC calendar dates. Pool facility power is shared between offers.",
+      "imageId": "portfolio",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-12dae5f0417a27b074f4ba99189979e4c545c2a47c32b83b90dab173598aed5a",
+      "planRoot": "sha256-5784b1378e06aded05e298b3aa28ce1eb955e1d7947fcd84396ec4dd6d736b08",
+      "receiptId": "qr_303f24d0ec404ba4a5eb2634",
+      "resultRoot": "sha256-82dd4b4f3a4c4af8188be9f0e7be4dbf2273670009b5bc027f7bd310c6e4ab54",
+      "start": 0,
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "portfolio",
+      "match": "all",
+      "planRoot": "sha256-5784b1378e06aded05e298b3aa28ce1eb955e1d7947fcd84396ec4dd6d736b08",
+      "receiptId": "qr_303f24d0ec404ba4a5eb2634",
+      "resultRoot": "sha256-82dd4b4f3a4c4af8188be9f0e7be4dbf2273670009b5bc027f7bd310c6e4ab54",
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    }
+  ],
+  "version": 1
+}

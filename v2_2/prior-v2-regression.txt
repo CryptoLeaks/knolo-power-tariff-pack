@@ -1,0 +1,42 @@
+test_base_alpha (test_passport.BusinessTests.test_base_alpha) ... ok
+test_beta_meter (test_passport.BusinessTests.test_beta_meter) ... ok
+test_boolean_string (test_passport.BusinessTests.test_boolean_string) ... ok
+test_both_reasons (test_passport.BusinessTests.test_both_reasons) ... ok
+test_budget (test_passport.BusinessTests.test_budget) ... ok
+test_capacity_ends_early (test_passport.BusinessTests.test_capacity_ends_early) ... ok
+test_capacity_insufficient (test_passport.BusinessTests.test_capacity_insufficient) ... ok
+test_capacity_overlap (test_passport.BusinessTests.test_capacity_overlap) ... ok
+test_capex_all_in (test_passport.BusinessTests.test_capex_all_in) ... ok
+test_currency (test_passport.BusinessTests.test_currency) ... ok
+test_distinct_utilization (test_passport.BusinessTests.test_distinct_utilization) ... ok
+test_exact_threshold (test_passport.BusinessTests.test_exact_threshold) ... ok
+test_expiry_exclusive (test_passport.BusinessTests.test_expiry_exclusive) ... ok
+test_future_evidence (test_passport.BusinessTests.test_future_evidence) ... ok
+test_future_ready (test_passport.BusinessTests.test_future_ready) ... ok
+test_horizon (test_passport.BusinessTests.test_horizon) ... ok
+test_independent_confirmation (test_passport.BusinessTests.test_independent_confirmation) ... ok
+test_independent_fraction_oracle (test_passport.BusinessTests.test_independent_fraction_oracle) ... ok
+test_invalid_values (test_passport.BusinessTests.test_invalid_values) ... ok
+test_missing_capacity (test_passport.BusinessTests.test_missing_capacity) ... ok
+test_missing_fees (test_passport.BusinessTests.test_missing_fees) ... ok
+test_no_permission (test_passport.BusinessTests.test_no_permission) ... ok
+test_pue_under_one (test_passport.BusinessTests.test_pue_under_one) ... ok
+test_time_window (test_passport.BusinessTests.test_time_window) ... ok
+test_unknown_meter (test_passport.BusinessTests.test_unknown_meter) ... ok
+test_wrong_offer (test_passport.BusinessTests.test_wrong_offer) ... ok
+test_wrong_revision (test_passport.BusinessTests.test_wrong_revision) ... ok
+test_zero_energy (test_passport.BusinessTests.test_zero_energy) ... ok
+test_all_twelve_real_receipts (test_passport.RealProofTests.test_all_twelve_real_receipts) ... ok
+test_false_ai_with_correct_receipts (test_passport.RealProofTests.test_false_ai_with_correct_receipts) ... ok
+test_old_valid_receipt (test_passport.RealProofTests.test_old_valid_receipt) ... ok
+test_other_offer_valid_receipt (test_passport.RealProofTests.test_other_offer_valid_receipt) ... ok
+test_tampered_image (test_passport.RealProofTests.test_tampered_image) ... ok
+test_tampered_receipt (test_passport.RealProofTests.test_tampered_receipt) ... ok
+test_valid_receipts_wrong_decision (test_passport.RealProofTests.test_valid_receipts_wrong_decision) ... ok
+test_valid_superseded_offer (test_passport.RealProofTests.test_valid_superseded_offer) ... ok
+test_wrong_request (test_passport.RealProofTests.test_wrong_request) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 16.927s
+
+OK

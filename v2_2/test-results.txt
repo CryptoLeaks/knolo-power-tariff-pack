@@ -1,0 +1,26 @@
+test_actual_pack_records (test_portfolio.PortfolioTests.test_actual_pack_records) ... ok
+test_alternative_cheapest (test_portfolio.PortfolioTests.test_alternative_cheapest) ... ok
+test_bad_types_booleans_duplicates (test_portfolio.PortfolioTests.test_bad_types_booleans_duplicates) ... ok
+test_claim_gate_false_allocation (test_portfolio.PortfolioTests.test_claim_gate_false_allocation) ... ok
+test_contradictory_ledger (test_portfolio.PortfolioTests.test_contradictory_ledger) ... ok
+test_dates_scope (test_portfolio.PortfolioTests.test_dates_scope) ... ok
+test_deterministic_tie (test_portfolio.PortfolioTests.test_deterministic_tie) ... ok
+test_exact_capacity_equality (test_portfolio.PortfolioTests.test_exact_capacity_equality) ... ok
+test_independent_oracle_240_seeded_scenarios (test_portfolio.PortfolioTests.test_independent_oracle_240_seeded_scenarios) ... ok
+test_individual_pass_joint_fails (test_portfolio.PortfolioTests.test_individual_pass_joint_fails) ... ok
+test_later_capacity_drop (test_portfolio.PortfolioTests.test_later_capacity_drop) ... ok
+test_ledger_gap_and_overlap (test_portfolio.PortfolioTests.test_ledger_gap_and_overlap) ... ok
+test_missing_record_and_extra (test_portfolio.PortfolioTests.test_missing_record_and_extra) ... ok
+test_offer_window (test_portfolio.PortfolioTests.test_offer_window) ... ok
+test_order_independent (test_portfolio.PortfolioTests.test_order_independent) ... ok
+test_same_offer_concurrent_cap (test_portfolio.PortfolioTests.test_same_offer_concurrent_cap) ... ok
+test_search_limit (test_portfolio.PortfolioTests.test_search_limit) ... ok
+test_touching_windows (test_portfolio.PortfolioTests.test_touching_windows) ... ok
+test_unconfirmed_or_expired (test_portfolio.PortfolioTests.test_unconfirmed_or_expired) ... ok
+test_unknown_option_or_pool (test_portfolio.PortfolioTests.test_unknown_option_or_pool) ... ok
+test_wrong_genuine_receipt (test_portfolio.PortfolioTests.test_wrong_genuine_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 5.284s
+
+OK

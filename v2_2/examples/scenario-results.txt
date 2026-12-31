@@ -1,0 +1,6 @@
+forced-conflict REJECT None
+reroute REVIEW {'first': 'a-r1', 'second': 'c-r1'}
+staggered REVIEW {'first': 'a-r1', 'second': 'b-r1'}
+late-drop REJECT None
+individual-a REVIEW {'first': 'a-r1'}
+individual-b REVIEW {'second': 'b-r1'}

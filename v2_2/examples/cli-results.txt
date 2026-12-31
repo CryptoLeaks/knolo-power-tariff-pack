@@ -1,0 +1,4 @@
+{"business_status": "REJECT", "decision_digest": "c52bd8790ffe63c6308145231030fbfa60b1ac2aa291ef8db606b0134c873815", "reason": "EXACT_INDEPENDENT_REPLAY_MATCH", "verdict": "ACCEPT"}
+valid exit=0
+{"first_difference": "/decision/fields", "reason": "INDEPENDENT_DECISION_MISMATCH", "verdict": "REJECT"}
+rehashed false claim exit=2

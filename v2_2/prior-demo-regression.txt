@@ -1,0 +1,1 @@
+6/6 interactive scenario transitions; 18/18 displayed status checks; rank exclusion and offline asset checks passed (Node DOM harness).

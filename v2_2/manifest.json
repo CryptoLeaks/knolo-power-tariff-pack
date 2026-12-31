@@ -1,0 +1,152 @@
+{
+  "a-r1": {
+    "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+    "object_id": "sha256-94ad0d26c4ff8808b0510ac0437fcf6096e0a0ccd3a95451e5c3b4f792ea060a",
+    "query": "passport-portfolio-a-r1",
+    "receipt_id": "qr_a40084c6f19a4bb4939b4b62",
+    "receipt_sha256": "c25fd9b910100d00208a2628c238991811a4d8fbd4541bf2aa4989081449959f",
+    "record": {
+      "confirmed": true,
+      "effective_usd_per_it_kwh": "0.04",
+      "expires": "2027-01-08",
+      "id": "a-r1",
+      "issued": "2026-12-30",
+      "kind": "offer",
+      "max_it_mw": "1.5",
+      "pool": "east",
+      "pue": "1.10",
+      "ready_from": "2027-01-01",
+      "ready_until": "2027-02-01",
+      "revision": 1
+    },
+    "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+  },
+  "b-r1": {
+    "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+    "object_id": "sha256-d0a7139334ec1169db428565fb3b4e7f8d2516708808a38d989bd646f9fc02b0",
+    "query": "passport-portfolio-b-r1",
+    "receipt_id": "qr_f894b67556294c789d28bd44",
+    "receipt_sha256": "2e93a1c16d8656eae827c307fecd9fcf78fe5681168b7574e5322f92b0e45dcc",
+    "record": {
+      "confirmed": true,
+      "effective_usd_per_it_kwh": "0.045",
+      "expires": "2027-01-08",
+      "id": "b-r1",
+      "issued": "2026-12-30",
+      "kind": "offer",
+      "max_it_mw": "1.5",
+      "pool": "east",
+      "pue": "1.10",
+      "ready_from": "2027-01-01",
+      "ready_until": "2027-02-01",
+      "revision": 1
+    },
+    "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+  },
+  "c-r1": {
+    "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+    "object_id": "sha256-80cc7be904a546696f4529cc1439e0a012f5b4113a8833ba882aa2e03c22279b",
+    "query": "passport-portfolio-c-r1",
+    "receipt_id": "qr_90534111013140b9b1619011",
+    "receipt_sha256": "63deaaf9acfa2dba8d83abeeaae3eadb9af2a1624e7a44eadccecf1e617902d4",
+    "record": {
+      "confirmed": true,
+      "effective_usd_per_it_kwh": "0.055",
+      "expires": "2027-01-08",
+      "id": "c-r1",
+      "issued": "2026-12-30",
+      "kind": "offer",
+      "max_it_mw": "1.2",
+      "pool": "west",
+      "pue": "1.15",
+      "ready_from": "2027-01-01",
+      "ready_until": "2027-02-01",
+      "revision": 1
+    },
+    "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+  },
+  "east": {
+    "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+    "object_id": "sha256-dc9879c435dd3bd655c1beb82d1192d8e55282af77e78c39bd91756b7a8d6354",
+    "query": "passport-portfolio-east",
+    "receipt_id": "qr_fe4cff8880294937816d95c9",
+    "receipt_sha256": "0b4a2d36bfbf40d22d8cddb52010b10d9e63df451ea4bdd6700b32159d767028",
+    "record": {
+      "confirmed": true,
+      "expires": "2027-01-08",
+      "id": "east",
+      "intervals": [
+        {
+          "committed_mw": "0.5",
+          "from": "2027-01-01",
+          "gross_mw": "2.5",
+          "reserved_mw": "0.2",
+          "until": "2027-01-16"
+        },
+        {
+          "committed_mw": "0.5",
+          "from": "2027-01-16",
+          "gross_mw": "2.4",
+          "reserved_mw": "0.2",
+          "until": "2027-02-01"
+        }
+      ],
+      "issued": "2026-12-30",
+      "kind": "pool",
+      "revision": 1
+    },
+    "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+  },
+  "registry": {
+    "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+    "object_id": "sha256-12dae5f0417a27b074f4ba99189979e4c545c2a47c32b83b90dab173598aed5a",
+    "query": "passport-portfolio-registry",
+    "receipt_id": "qr_303f24d0ec404ba4a5eb2634",
+    "receipt_sha256": "3650a767c27250d6a0c85e207a15913e1bc317e5ef82d4df8b39bd1615c8966b",
+    "record": {
+      "confirmed": true,
+      "expires": "2027-01-08",
+      "id": "portfolio-jan-r1",
+      "issued": "2026-12-30",
+      "kind": "registry",
+      "offers": [
+        "a-r1",
+        "b-r1",
+        "c-r1"
+      ],
+      "pools": [
+        "east",
+        "west"
+      ],
+      "ready_from": "2027-01-01",
+      "ready_until": "2027-02-01",
+      "revision": 1
+    },
+    "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+  },
+  "west": {
+    "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+    "object_id": "sha256-d146c33c55e0b574d282a6e23b37503c1124b08e4f4b2c48b7b97af2ee0d7f85",
+    "query": "passport-portfolio-west",
+    "receipt_id": "qr_ccf1e5be4ef7473fa7ce66c7",
+    "receipt_sha256": "fb5cc77c9001964a0f017a220b29f99fb63e404f179f55099800a347786dcf17",
+    "record": {
+      "confirmed": true,
+      "expires": "2027-01-08",
+      "id": "west",
+      "intervals": [
+        {
+          "committed_mw": "0.3",
+          "from": "2027-01-01",
+          "gross_mw": "2.0",
+          "reserved_mw": "0.2",
+          "until": "2027-02-01"
+        }
+      ],
+      "issued": "2026-12-30",
+      "kind": "pool",
+      "revision": 1
+    },
+    "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+  }
+}

@@ -1,0 +1,23 @@
+test_actual_cli_roundtrip (test_agent_gate.GateTests.test_actual_cli_roundtrip) ... ok
+test_correct_but_other_offer (test_agent_gate.GateTests.test_correct_but_other_offer) ... ok
+test_extra_claim_actual_baseline (test_agent_gate.GateTests.test_extra_claim_actual_baseline) ... ok
+test_failed_local_proof_abstains (test_agent_gate.GateTests.test_failed_local_proof_abstains) ... ok
+test_forged_pin (test_agent_gate.GateTests.test_forged_pin) ... ok
+test_input_parser (test_agent_gate.GateTests.test_input_parser) ... ok
+test_invalid_reference_slug (test_agent_gate.GateTests.test_invalid_reference_slug) ... ok
+test_invalid_request_types (test_agent_gate.GateTests.test_invalid_request_types) ... ok
+test_key_order_invariant (test_agent_gate.GateTests.test_key_order_invariant) ... ok
+test_positive (test_agent_gate.GateTests.test_positive) ... ok
+test_rehashed_wrong_decision (test_agent_gate.GateTests.test_rehashed_wrong_decision) ... ok
+test_rehashed_wrong_price (test_agent_gate.GateTests.test_rehashed_wrong_price) ... ok
+test_rehashed_wrong_request (test_agent_gate.GateTests.test_rehashed_wrong_request) ... ok
+test_seeded_mutation_suite (test_agent_gate.GateTests.test_seeded_mutation_suite) ... ok
+test_type_confusion_actual_baseline (test_agent_gate.GateTests.test_type_confusion_actual_baseline) ... ok
+test_type_confusion_rehashed (test_agent_gate.GateTests.test_type_confusion_rehashed) ... ok
+test_unknown_request_field (test_agent_gate.GateTests.test_unknown_request_field) ... ok
+test_valid_hold_is_valid_answer (test_agent_gate.GateTests.test_valid_hold_is_valid_answer) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 12.444s
+
+OK

@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 138,
+      "excerpt": "source: skills/east/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-portfolio-east\ndescription: Fictional portfolio decision evidence.\n---",
+      "imageId": "portfolio",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-09d546056ed4be2bb1abfcf8e124ab1b3975f54cbb71261054f8f0569275667e",
+      "planRoot": "sha256-26f3841e6049608b2debfa44f15b9c4f08d3c29e55431fcfad462b8f6472d31a",
+      "receiptId": "qr_fe4cff8880294937816d95c9",
+      "resultRoot": "sha256-de8a087f6a2fe4060c450d28944cea7bd78ab1ebce2175aa0f32ca2a7d886cd8",
+      "start": 0,
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    },
+    {
+      "end": 524,
+      "excerpt": "source: skills/east/SKILL.md\nlocator: lines 5-8\n\n# passport-portfolio-east\nRECORD {\"confirmed\":true,\"expires\":\"2027-01-08\",\"id\":\"east\",\"intervals\":[{\"committed_mw\":\"0.5\",\"from\":\"2027-01-01\",\"gross_mw\":\"2.5\",\"reserved_mw\":\"0.2\",\"until\":\"2027-01-16\"},{\"committed_mw\":\"0.5\",\"from\":\"2027-01-16\",\"gross_mw\":\"2.4\",\"reserved_mw\":\"0.2\",\"until\":\"2027-02-01\"}],\"issued\":\"2026-12-30\",\"kind\":\"pool\",\"revision\":1}\nSynthetic demonstration only. All intervals are half-open UTC calendar dates. Pool facility power is shared between offers.",
+      "imageId": "portfolio",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-dc9879c435dd3bd655c1beb82d1192d8e55282af77e78c39bd91756b7a8d6354",
+      "planRoot": "sha256-26f3841e6049608b2debfa44f15b9c4f08d3c29e55431fcfad462b8f6472d31a",
+      "receiptId": "qr_fe4cff8880294937816d95c9",
+      "resultRoot": "sha256-de8a087f6a2fe4060c450d28944cea7bd78ab1ebce2175aa0f32ca2a7d886cd8",
+      "start": 0,
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "portfolio",
+      "match": "all",
+      "planRoot": "sha256-26f3841e6049608b2debfa44f15b9c4f08d3c29e55431fcfad462b8f6472d31a",
+      "receiptId": "qr_fe4cff8880294937816d95c9",
+      "resultRoot": "sha256-de8a087f6a2fe4060c450d28944cea7bd78ab1ebce2175aa0f32ca2a7d886cd8",
+      "stateRoot": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+    }
+  ],
+  "version": 1
+}
