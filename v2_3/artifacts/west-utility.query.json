@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 458,
+      "excerpt": "source: skills/west-utility/SKILL.md\nlocator: lines 5-8\n\n# passport-authority-west-utility\nRECORD {\"assignment\":\"verified\",\"confirmed\":true,\"expires\":\"2027-01-08\",\"firm_mw\":\"1.9\",\"from\":\"2027-01-01\",\"holder\":\"west-host\",\"id\":\"west-utility\",\"interruptible_mw\":\"0.1\",\"issued\":\"2026-12-30\",\"kind\":\"utility\",\"planned_mw\":\"7\",\"pool\":\"west\",\"revision\":1,\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-031dfe8d6ad76daa007766339bf8eb81f4bafdb1f1b63fca046c85699c11b10f",
+      "planRoot": "sha256-aafc7517011ece6661532a4b2b51d110b5bd37ed454895d7e7dcae1971ba38bb",
+      "receiptId": "qr_38968f9cb36449529bf42eb8",
+      "resultRoot": "sha256-1c9726d3acf3e821b27794bcf34c47dc51a322cf688465e6a29bc5f9b417ac30",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    },
+    {
+      "end": 157,
+      "excerpt": "source: skills/west-utility/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-authority-west-utility\ndescription: Fictional independent authority evidence.\n---",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-6b7bb5688e6c1a848904e1bbf68ab81283f42370632e0c5340b9e2deed8c9a40",
+      "planRoot": "sha256-aafc7517011ece6661532a4b2b51d110b5bd37ed454895d7e7dcae1971ba38bb",
+      "receiptId": "qr_38968f9cb36449529bf42eb8",
+      "resultRoot": "sha256-1c9726d3acf3e821b27794bcf34c47dc51a322cf688465e6a29bc5f9b417ac30",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "authority",
+      "match": "all",
+      "planRoot": "sha256-aafc7517011ece6661532a4b2b51d110b5bd37ed454895d7e7dcae1971ba38bb",
+      "receiptId": "qr_38968f9cb36449529bf42eb8",
+      "resultRoot": "sha256-1c9726d3acf3e821b27794bcf34c47dc51a322cf688465e6a29bc5f9b417ac30",
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "version": 1
+}

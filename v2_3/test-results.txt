@@ -1,0 +1,22 @@
+test_bad_enum (test_authority.AuthorityTests.test_bad_enum) ... ok
+test_denied_assignment (test_authority.AuthorityTests.test_denied_assignment) ... ok
+test_firm_boundary (test_authority.AuthorityTests.test_firm_boundary) ... ok
+test_holder_conflict (test_authority.AuthorityTests.test_holder_conflict) ... ok
+test_independent_truth_table (test_authority.AuthorityTests.test_independent_truth_table) ... ok
+test_individual_physical_pass_authority_hold (test_authority.AuthorityTests.test_individual_physical_pass_authority_hold) ... ok
+test_missing_rights (test_authority.AuthorityTests.test_missing_rights) ... ok
+test_planned_interruptible_does_not_increase_firm (test_authority.AuthorityTests.test_planned_interruptible_does_not_increase_firm) ... ok
+test_rehashed_wrong_decision (test_authority.AuthorityTests.test_rehashed_wrong_decision) ... ok
+test_rights_window_hole (test_authority.AuthorityTests.test_rights_window_hole) ... ok
+test_shared_physical_reject (test_authority.AuthorityTests.test_shared_physical_reject) ... ok
+test_stale_rights (test_authority.AuthorityTests.test_stale_rights) ... ok
+test_uncertain_joint (test_authority.AuthorityTests.test_uncertain_joint) ... ok
+test_verified_alternative (test_authority.AuthorityTests.test_verified_alternative) ... ok
+test_west_shared_reject (test_authority.AuthorityTests.test_west_shared_reject) ... ok
+test_wrong_pool (test_authority.AuthorityTests.test_wrong_pool) ... ok
+test_zero_headroom_known (test_authority.AuthorityTests.test_zero_headroom_known) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.067s
+
+OK

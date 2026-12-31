@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 419,
+      "excerpt": "source: skills/west-control/SKILL.md\nlocator: lines 5-8\n\n# passport-authority-west-control\nRECORD {\"confirmed\":true,\"control\":\"verified\",\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"id\":\"west-control\",\"issued\":\"2026-12-30\",\"kind\":\"control\",\"operator\":\"west-host\",\"permit\":\"verified\",\"pool\":\"west\",\"revision\":1,\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-19e30e6313555e65be11263881e45aeaccc38dfb15db40e00fcd4253c7a7a5b1",
+      "planRoot": "sha256-6d5794e8f2ad4c7dff291e7abff8ea10e286e753e72c7232c673a9c11abc46bb",
+      "receiptId": "qr_8b4c0d1d5b604f28b49119ce",
+      "resultRoot": "sha256-f1fa93bf83ffafee5f9839617689daa046946ee08342b5266ab26161289a9139",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    },
+    {
+      "end": 157,
+      "excerpt": "source: skills/west-control/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-authority-west-control\ndescription: Fictional independent authority evidence.\n---",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-96265228818979424b02bfa4b08935e87545b66c2f592b5a22123222500201e3",
+      "planRoot": "sha256-6d5794e8f2ad4c7dff291e7abff8ea10e286e753e72c7232c673a9c11abc46bb",
+      "receiptId": "qr_8b4c0d1d5b604f28b49119ce",
+      "resultRoot": "sha256-f1fa93bf83ffafee5f9839617689daa046946ee08342b5266ab26161289a9139",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "authority",
+      "match": "all",
+      "planRoot": "sha256-6d5794e8f2ad4c7dff291e7abff8ea10e286e753e72c7232c673a9c11abc46bb",
+      "receiptId": "qr_8b4c0d1d5b604f28b49119ce",
+      "resultRoot": "sha256-f1fa93bf83ffafee5f9839617689daa046946ee08342b5266ab26161289a9139",
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "version": 1
+}

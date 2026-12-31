@@ -1,0 +1,121 @@
+{
+  "decision": {
+    "assignment": {
+      "first": "a-r1"
+    },
+    "physical_status": "REVIEW",
+    "reason": "FALSE_AUTHORITY",
+    "status": "REVIEW"
+  },
+  "decision_digest": "0fc45c8a748f56a11b876d87a266b1a1619b33d7de8c99b67db05d7b0b070b86",
+  "manifest_sha256": {
+    "authority": "8cd482ad5ae11f8ea7ec837100d1d1a2ec0044f961378e6b2deb8f2d16597814",
+    "capacity": "f17827be47522bbe7ee842d3af518128ff142e1b422eb874dfda2d034e2bee2b"
+  },
+  "pins": {
+    "authority": {
+      "east-control": {
+        "image_sha256": "7ed1d04e73c1df92b457f826dac95352323ed0e98207db4e642fd645af027546",
+        "object_id": "sha256-f34b9dac3ab89a7a697497978956f28d2e158c93aa76a1614e5eb67d59158f79",
+        "receipt_id": "qr_82fcf784a6504430be27ad76",
+        "receipt_sha256": "22c72f5dbbf934a80b9dff0b0d1b3d2b391c30f05ace03e933cdd06aae41da64",
+        "state_root": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+      },
+      "east-land": {
+        "image_sha256": "7ed1d04e73c1df92b457f826dac95352323ed0e98207db4e642fd645af027546",
+        "object_id": "sha256-006a928bf15435c4cc26c11a02806cbf27d1aa472f9a661e1cbc8fcd0fc0b297",
+        "receipt_id": "qr_7b0932b8cddf4f6dbb3dcb5b",
+        "receipt_sha256": "b6efbe2d00a1d7e133d25e51dcd51a54c3e3e9b374292af5103a2cee6a6e8dfd",
+        "state_root": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+      },
+      "east-utility": {
+        "image_sha256": "7ed1d04e73c1df92b457f826dac95352323ed0e98207db4e642fd645af027546",
+        "object_id": "sha256-ac5c38f21c1538aa3a94870771fd25d870efe5072cd4a7bb7ee782f590a924a6",
+        "receipt_id": "qr_ba9e63e033234475a1e9219c",
+        "receipt_sha256": "1c5d9ce245a9f0e367de276da3f0672bda45289e1688db19cca940f9e909a5c7",
+        "state_root": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+      },
+      "west-control": {
+        "image_sha256": "7ed1d04e73c1df92b457f826dac95352323ed0e98207db4e642fd645af027546",
+        "object_id": "sha256-19e30e6313555e65be11263881e45aeaccc38dfb15db40e00fcd4253c7a7a5b1",
+        "receipt_id": "qr_8b4c0d1d5b604f28b49119ce",
+        "receipt_sha256": "d8f8013aed7424493ddc91c9b758eb673a510f0a18dfa5f2d6e2bb76edf4eca9",
+        "state_root": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+      },
+      "west-land": {
+        "image_sha256": "7ed1d04e73c1df92b457f826dac95352323ed0e98207db4e642fd645af027546",
+        "object_id": "sha256-2babde857f31b5a5287919bd69975359a474c86024ecfa7a4bd7f0f1c43ca8c9",
+        "receipt_id": "qr_b938a86b889c4660b6f1d2f3",
+        "receipt_sha256": "cbfdb12e0aa1f9c95ba490bb374a040c4582d832fe2f9fa3ee96ab2eae4751eb",
+        "state_root": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+      },
+      "west-utility": {
+        "image_sha256": "7ed1d04e73c1df92b457f826dac95352323ed0e98207db4e642fd645af027546",
+        "object_id": "sha256-031dfe8d6ad76daa007766339bf8eb81f4bafdb1f1b63fca046c85699c11b10f",
+        "receipt_id": "qr_38968f9cb36449529bf42eb8",
+        "receipt_sha256": "d469ea89e53e0bc6da86daf683fdd3369e43f9db68b7a5795689bc02660c02b3",
+        "state_root": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+      }
+    },
+    "capacity": {
+      "a-r1": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-94ad0d26c4ff8808b0510ac0437fcf6096e0a0ccd3a95451e5c3b4f792ea060a",
+        "receipt_id": "qr_a40084c6f19a4bb4939b4b62",
+        "receipt_sha256": "c25fd9b910100d00208a2628c238991811a4d8fbd4541bf2aa4989081449959f",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "b-r1": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-d0a7139334ec1169db428565fb3b4e7f8d2516708808a38d989bd646f9fc02b0",
+        "receipt_id": "qr_f894b67556294c789d28bd44",
+        "receipt_sha256": "2e93a1c16d8656eae827c307fecd9fcf78fe5681168b7574e5322f92b0e45dcc",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "c-r1": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-80cc7be904a546696f4529cc1439e0a012f5b4113a8833ba882aa2e03c22279b",
+        "receipt_id": "qr_90534111013140b9b1619011",
+        "receipt_sha256": "63deaaf9acfa2dba8d83abeeaae3eadb9af2a1624e7a44eadccecf1e617902d4",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "east": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-dc9879c435dd3bd655c1beb82d1192d8e55282af77e78c39bd91756b7a8d6354",
+        "receipt_id": "qr_fe4cff8880294937816d95c9",
+        "receipt_sha256": "0b4a2d36bfbf40d22d8cddb52010b10d9e63df451ea4bdd6700b32159d767028",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "registry": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-12dae5f0417a27b074f4ba99189979e4c545c2a47c32b83b90dab173598aed5a",
+        "receipt_id": "qr_303f24d0ec404ba4a5eb2634",
+        "receipt_sha256": "3650a767c27250d6a0c85e207a15913e1bc317e5ef82d4df8b39bd1615c8966b",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "west": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-d146c33c55e0b574d282a6e23b37503c1124b08e4f4b2c48b7b97af2ee0d7f85",
+        "receipt_id": "qr_ccf1e5be4ef7473fa7ce66c7",
+        "receipt_sha256": "fb5cc77c9001964a0f017a220b29f99fb63e404f179f55099800a347786dcf17",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      }
+    }
+  },
+  "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+  "request": {
+    "as_of": "2026-12-31",
+    "workloads": [
+      {
+        "from": "2027-01-01",
+        "id": "first",
+        "it_mw": "1",
+        "options": [
+          "a-r1"
+        ],
+        "until": "2027-02-01"
+      }
+    ]
+  },
+  "schema": "power-passport-authority-v2.3"
+}

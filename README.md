@@ -49,3 +49,7 @@ and returns an exact lowest-modeled-cost feasible alternative when one exists.
 Six new receipt-bound portfolio records, 21 tests (including 240 independent
 day-grid oracle scenarios), and an end-to-end CLI claim rejection demo.
 Every previous release remains available unchanged.
+
+### V2.3: separate authority and capacity proofs
+
+See [Power Passport 2.3](v2_3/README.md): physical feasibility does not establish control or firm legal delivery; two independent synthetic V5 packs compose into a rights-aware portfolio decision. Reproduce with `bash v2_3/reproduce.sh`. All prior release artifacts are preserved.

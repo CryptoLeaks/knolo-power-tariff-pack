@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 151,
+      "excerpt": "source: skills/west-land/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-authority-west-land\ndescription: Fictional independent authority evidence.\n---",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-19118e189708ea3cf17b1ec6f0ec481ef3822d3738c97d0252dab44f73da2ed4",
+      "planRoot": "sha256-fe4b81d1d2cde6626350b9f488945007bc901db306aca53ec0f46037385c29e2",
+      "receiptId": "qr_b938a86b889c4660b6f1d2f3",
+      "resultRoot": "sha256-14378807eb0f410cb0896d9751e2eb73864ff58b161fb352d30bbe123fcc19c6",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    },
+    {
+      "end": 407,
+      "excerpt": "source: skills/west-land/SKILL.md\nlocator: lines 5-8\n\n# passport-authority-west-land\nRECORD {\"confirmed\":true,\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"holder\":\"west-host\",\"id\":\"west-land\",\"issued\":\"2026-12-30\",\"kind\":\"land\",\"occupancy\":\"verified\",\"pool\":\"west\",\"revision\":1,\"tenure\":\"verified\",\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-2babde857f31b5a5287919bd69975359a474c86024ecfa7a4bd7f0f1c43ca8c9",
+      "planRoot": "sha256-fe4b81d1d2cde6626350b9f488945007bc901db306aca53ec0f46037385c29e2",
+      "receiptId": "qr_b938a86b889c4660b6f1d2f3",
+      "resultRoot": "sha256-14378807eb0f410cb0896d9751e2eb73864ff58b161fb352d30bbe123fcc19c6",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "authority",
+      "match": "all",
+      "planRoot": "sha256-fe4b81d1d2cde6626350b9f488945007bc901db306aca53ec0f46037385c29e2",
+      "receiptId": "qr_b938a86b889c4660b6f1d2f3",
+      "resultRoot": "sha256-14378807eb0f410cb0896d9751e2eb73864ff58b161fb352d30bbe123fcc19c6",
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "version": 1
+}

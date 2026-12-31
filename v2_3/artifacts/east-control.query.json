@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 157,
+      "excerpt": "source: skills/east-control/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-authority-east-control\ndescription: Fictional independent authority evidence.\n---",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-5837d66f259a7502deab106a3acc33bc0b1ee44ac14feebb1b0210cc91738dd4",
+      "planRoot": "sha256-79653916c1d155250905d5cff154da75357a0b80eb3d02e28d2602afcd24f9b0",
+      "receiptId": "qr_82fcf784a6504430be27ad76",
+      "resultRoot": "sha256-6b5483ed5bfa77bd8e6fb491822bb5c68d82478b95acba27f2e6b4d81e860662",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    },
+    {
+      "end": 418,
+      "excerpt": "source: skills/east-control/SKILL.md\nlocator: lines 5-8\n\n# passport-authority-east-control\nRECORD {\"confirmed\":true,\"control\":\"pending\",\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"id\":\"east-control\",\"issued\":\"2026-12-30\",\"kind\":\"control\",\"operator\":\"east-host\",\"permit\":\"verified\",\"pool\":\"east\",\"revision\":1,\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "authority",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-f34b9dac3ab89a7a697497978956f28d2e158c93aa76a1614e5eb67d59158f79",
+      "planRoot": "sha256-79653916c1d155250905d5cff154da75357a0b80eb3d02e28d2602afcd24f9b0",
+      "receiptId": "qr_82fcf784a6504430be27ad76",
+      "resultRoot": "sha256-6b5483ed5bfa77bd8e6fb491822bb5c68d82478b95acba27f2e6b4d81e860662",
+      "start": 0,
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "authority",
+      "match": "all",
+      "planRoot": "sha256-79653916c1d155250905d5cff154da75357a0b80eb3d02e28d2602afcd24f9b0",
+      "receiptId": "qr_82fcf784a6504430be27ad76",
+      "resultRoot": "sha256-6b5483ed5bfa77bd8e6fb491822bb5c68d82478b95acba27f2e6b4d81e860662",
+      "stateRoot": "sha256-e29f49047c87791bc79b33e8fadaa8e609218f380786894e0c093a3fa687d049"
+    }
+  ],
+  "version": 1
+}
