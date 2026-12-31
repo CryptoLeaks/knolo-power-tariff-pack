@@ -61,3 +61,7 @@ See [Power Passport 2.3](v2_3/README.md): physical feasibility does not establis
 ### Power Passport V2.5 — exact portfolio cash budget and fee scope
 
 [V2.5](v2_5/README.md) composes a separate synthetic commercial schedule V5 pack with capacity and time-scoped authority: full-load energy, meter boundary, one-time activation and distinct active-day fees. A $13,200 energy-only proxy becomes a $19,200 verified modeled commitment, so an $18,000 budget correctly yields HOLD; cheaper pending-rights options are not approved. Three new actual MCP receipts, independent exact-cost tests and adversarial claim rejection. Reproduce with `bash v2_5/reproduce.sh`. All previous release artifacts remain unchanged.
+
+### Reviewer exhibit — cross-version integrity and trace walkthrough
+
+[Open the reviewer guide](v2_6/README.md), then open `v2_6/review/index.html` locally. Compare five receipt-bound commercial decisions, inspect fifteen evidence pointers, and examine two real recorded rejected claims. The dependency-free `python v2_6/review_data.py --check` verifies 215 existing artifact hashes and exact generated exhibit consistency; `bash v2_6/reproduce.sh` runs the full real local QA. Browser presentation is recorded evidence, not live proof. All earlier packs and artifacts are preserved.

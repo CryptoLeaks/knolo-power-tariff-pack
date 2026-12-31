@@ -1,0 +1,14 @@
+test_adversarial (test_review.ReviewTests.test_adversarial) ... ok
+test_envelope_digest (test_review.ReviewTests.test_envelope_digest) ... ok
+test_generated_matches (test_review.ReviewTests.test_generated_matches) ... ok
+test_modified_file_fails (test_review.ReviewTests.test_modified_file_fails) ... ok
+test_path_escape (test_review.ReviewTests.test_path_escape) ... ok
+test_pointer_paths_and_digest (test_review.ReviewTests.test_pointer_paths_and_digest) ... ok
+test_release_manifests (test_review.ReviewTests.test_release_manifests) ... ok
+test_scenarios (test_review.ReviewTests.test_scenarios) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.117s
+
+OK
+DOM harness PASS: 5 case transitions, 15 receipt selections, 2 negative controls; links and displayed decision fields checked. Not a real browser.
