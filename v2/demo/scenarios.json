@@ -1,0 +1,1054 @@
+[
+  {
+    "title": "01 \u00b7 Original quote",
+    "label": "Missing capacity evidence",
+    "description": "ALPHA revision 1 quotes a low facility rate, but the available capacity is not independently confirmed.",
+    "items": [
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "alpha-r1",
+        "request": {
+          "as_of": "2026-12-25",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "585313243c0c144f1599f14d960e8e278868798d8240ce2216e8847737848e4b",
+            "receipt_id": "qr_fe1f45cb86b441dc86216826",
+            "object_id": "sha256-42018e1715158e81a2459944b7706b06e6a482eafc8eaa36f30b5425474cf717"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "74be72859e7eed44951f9693781fb02761472432c9276a5d95fa81b005cb18c7",
+            "receipt_id": "qr_200960d299634ad09f580c04",
+            "object_id": "sha256-3c981f0ccecc4c2bfb1360448f1f83d6c606b94c0a9e9c451745664200a56ecc"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "edee27dcecdc4b636d121167493bfe3a9906d3960868d0ce839c96833d5d36c5",
+            "receipt_id": "qr_889934e6b0944b9e90ab8179",
+            "object_id": "sha256-7d21a18d8b36f7fe391d9f494e9148e1bebc1221f5e856a9ff801f358c207ab0"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "HOLD",
+          "reasons": [
+            "UNCONFIRMED_CAPACITY"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "612864.00000",
+            "monthly_usd": "32288.83",
+            "effective_usd": "0.05900737",
+            "available_it_mw": "1.25000000",
+            "meter": "facility"
+          },
+          "offer": "ALPHA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "1606291fb36ecc9f5f617f09264df381abe4ec2b8217e4e2d432f8794bf7da3b"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "beta-r1",
+        "request": {
+          "as_of": "2026-12-25",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "c5ed048576678691c0fa1cd1c36586705c0f337176134c5a178b823661891cf8",
+            "receipt_id": "qr_d947dee69a964ef7820f64ef",
+            "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "f96a80f1672488d8c409eab57dc2d4be00232748532a2de25a36269e8c1e3fde",
+            "receipt_id": "qr_de03fc868a244eb5b7811dcf",
+            "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "7e448b412dadfc893766d76ab1ef86ad18e22c19302164709b4b2b6428943f52",
+            "receipt_id": "qr_4bd081999aa5454a8b649172",
+            "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REVIEW",
+          "reasons": [
+            "ALL_MODELED_GATES_PASSED"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "547200.000",
+            "monthly_usd": "29954.40",
+            "effective_usd": "0.05474123",
+            "available_it_mw": "1.18181818",
+            "meter": "it"
+          },
+          "offer": "BETA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "3cdb4a459a4b4ccfa7b6e242fcaaa5defc996322dfcce4818af67585253280b3"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "gamma-r1",
+        "request": {
+          "as_of": "2026-12-25",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "89a91282f4889c637d9618e567663790d24301e726fcf49a1afbcbaa78b82570",
+            "receipt_id": "qr_9396ab77588849f384644cc0",
+            "object_id": "sha256-5f7e3d05aaf71551f1f8af4073c06a98b10db253eef0bd68d8219022eafe4ed0"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1c544c312dd8a38a34f4b940f57ee34f57da891961a371616c7f5f00ee1003a6",
+            "receipt_id": "qr_a45fa74e49484c7fb80d2350",
+            "object_id": "sha256-60baa77d7fa209d03b6a498bde182d9da33361959913cd6dded6823ffecad5fa"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "ca34c567c31659d825849a11d85c56341feea069100bcad67a6408fe285c9403",
+            "receipt_id": "qr_93513d36209f4e279e3c6bc2",
+            "object_id": "sha256-f4304504fec6343f2b7f3e09ef1d8447457cbdb2d2103512e62ace03a741d764"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "ABOVE_BUDGET"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "656640.00000",
+            "monthly_usd": "37821.42",
+            "effective_usd": "0.06911810",
+            "available_it_mw": "1.66666667",
+            "meter": "facility"
+          },
+          "offer": "GAMMA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "5164f2e2c4eddcf9ea9fa69e7399b58b945a003722a8711f9683592755af1f0e"
+      }
+    ]
+  },
+  {
+    "title": "02 \u00b7 Updated evidence",
+    "label": "New revision, verified capacity",
+    "description": "A dated revision supplies the missing capacity confirmation; the receipt is verified against the correct revision.",
+    "items": [
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "alpha-r2",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "7cc623417b6a62cf525e84d0dba6b47a052f6b31b0b451b140abb2951a5824a8",
+            "receipt_id": "qr_2add99e9f8c84d7893556b4f",
+            "object_id": "sha256-71c49c3711b9474ca59a7f3b711364385902fd3df51c80eb6770d4c66a9ecf38"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1e6001c7f0991c9a754ad19d31732183e9dd2cfdd64c1daef60b3fa3075c7004",
+            "receipt_id": "qr_626749f5d9c14086a2b7f746",
+            "object_id": "sha256-1b5c815e2935aa20928719208b32c9af442fe787369d019c0a80e00278f48ee6"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "e385f72b93a4932a0c6cd84e3b9b6350a6c5de4efb9deba54a4d4094f8c061c9",
+            "receipt_id": "qr_4648021714e64be8aac03515",
+            "object_id": "sha256-56beb4aa9c196341319e627481a85b295dfa135d62cc9a4f5d3b531ceef1644c"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REVIEW",
+          "reasons": [
+            "ALL_MODELED_GATES_PASSED"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "612864.00000",
+            "monthly_usd": "32288.83",
+            "effective_usd": "0.05900737",
+            "available_it_mw": "1.25000000",
+            "meter": "facility"
+          },
+          "offer": "ALPHA",
+          "revision": 2
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "778cbe383eaddf7aea99e145a43a9e62e3efd2eb10b8a4b1f10558ff9869761a"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "beta-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "c5ed048576678691c0fa1cd1c36586705c0f337176134c5a178b823661891cf8",
+            "receipt_id": "qr_d947dee69a964ef7820f64ef",
+            "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "f96a80f1672488d8c409eab57dc2d4be00232748532a2de25a36269e8c1e3fde",
+            "receipt_id": "qr_de03fc868a244eb5b7811dcf",
+            "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "7e448b412dadfc893766d76ab1ef86ad18e22c19302164709b4b2b6428943f52",
+            "receipt_id": "qr_4bd081999aa5454a8b649172",
+            "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REVIEW",
+          "reasons": [
+            "ALL_MODELED_GATES_PASSED"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "547200.000",
+            "monthly_usd": "29954.40",
+            "effective_usd": "0.05474123",
+            "available_it_mw": "1.18181818",
+            "meter": "it"
+          },
+          "offer": "BETA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "634ff85d430e699f789d7e0b6e8be560ab25a15ea0112a6b12815f471a092e14"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "gamma-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "89a91282f4889c637d9618e567663790d24301e726fcf49a1afbcbaa78b82570",
+            "receipt_id": "qr_9396ab77588849f384644cc0",
+            "object_id": "sha256-5f7e3d05aaf71551f1f8af4073c06a98b10db253eef0bd68d8219022eafe4ed0"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1c544c312dd8a38a34f4b940f57ee34f57da891961a371616c7f5f00ee1003a6",
+            "receipt_id": "qr_a45fa74e49484c7fb80d2350",
+            "object_id": "sha256-60baa77d7fa209d03b6a498bde182d9da33361959913cd6dded6823ffecad5fa"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "ca34c567c31659d825849a11d85c56341feea069100bcad67a6408fe285c9403",
+            "receipt_id": "qr_93513d36209f4e279e3c6bc2",
+            "object_id": "sha256-f4304504fec6343f2b7f3e09ef1d8447457cbdb2d2103512e62ace03a741d764"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "ABOVE_BUDGET"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "656640.00000",
+            "monthly_usd": "37821.42",
+            "effective_usd": "0.06911810",
+            "available_it_mw": "1.66666667",
+            "meter": "facility"
+          },
+          "offer": "GAMMA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "e1461585671928c89bee30036716a9be964112f15f6cdff48725d9150d6839c6"
+      }
+    ]
+  },
+  {
+    "title": "03 \u00b7 Wrong valid receipt",
+    "label": "Genuine receipt, wrong revision",
+    "description": "A valid ALPHA revision 1 commercial receipt is supplied for revision 2. Knolo replay succeeds, but the independent scope check refuses it.",
+    "items": [
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "alpha-r2",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "7cc623417b6a62cf525e84d0dba6b47a052f6b31b0b451b140abb2951a5824a8",
+            "receipt_id": "qr_2add99e9f8c84d7893556b4f",
+            "object_id": "sha256-71c49c3711b9474ca59a7f3b711364385902fd3df51c80eb6770d4c66a9ecf38"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1e6001c7f0991c9a754ad19d31732183e9dd2cfdd64c1daef60b3fa3075c7004",
+            "receipt_id": "qr_626749f5d9c14086a2b7f746",
+            "object_id": "sha256-1b5c815e2935aa20928719208b32c9af442fe787369d019c0a80e00278f48ee6"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "e385f72b93a4932a0c6cd84e3b9b6350a6c5de4efb9deba54a4d4094f8c061c9",
+            "receipt_id": "qr_4648021714e64be8aac03515",
+            "object_id": "sha256-56beb4aa9c196341319e627481a85b295dfa135d62cc9a4f5d3b531ceef1644c"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "HOLD",
+          "reasons": [
+            "RECEIPT_SCOPE_MISMATCH"
+          ],
+          "metrics": null
+        },
+        "proof_status": "FAILED",
+        "decision_digest": "3a96138e0a1b663129158c299ae2e7ab7a15461bc4e37a9c0440b7b4f4a6c0b0"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "beta-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "c5ed048576678691c0fa1cd1c36586705c0f337176134c5a178b823661891cf8",
+            "receipt_id": "qr_d947dee69a964ef7820f64ef",
+            "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "f96a80f1672488d8c409eab57dc2d4be00232748532a2de25a36269e8c1e3fde",
+            "receipt_id": "qr_de03fc868a244eb5b7811dcf",
+            "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "7e448b412dadfc893766d76ab1ef86ad18e22c19302164709b4b2b6428943f52",
+            "receipt_id": "qr_4bd081999aa5454a8b649172",
+            "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REVIEW",
+          "reasons": [
+            "ALL_MODELED_GATES_PASSED"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "547200.000",
+            "monthly_usd": "29954.40",
+            "effective_usd": "0.05474123",
+            "available_it_mw": "1.18181818",
+            "meter": "it"
+          },
+          "offer": "BETA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "634ff85d430e699f789d7e0b6e8be560ab25a15ea0112a6b12815f471a092e14"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "gamma-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "89a91282f4889c637d9618e567663790d24301e726fcf49a1afbcbaa78b82570",
+            "receipt_id": "qr_9396ab77588849f384644cc0",
+            "object_id": "sha256-5f7e3d05aaf71551f1f8af4073c06a98b10db253eef0bd68d8219022eafe4ed0"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1c544c312dd8a38a34f4b940f57ee34f57da891961a371616c7f5f00ee1003a6",
+            "receipt_id": "qr_a45fa74e49484c7fb80d2350",
+            "object_id": "sha256-60baa77d7fa209d03b6a498bde182d9da33361959913cd6dded6823ffecad5fa"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "ca34c567c31659d825849a11d85c56341feea069100bcad67a6408fe285c9403",
+            "receipt_id": "qr_93513d36209f4e279e3c6bc2",
+            "object_id": "sha256-f4304504fec6343f2b7f3e09ef1d8447457cbdb2d2103512e62ace03a741d764"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "ABOVE_BUDGET"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "656640.00000",
+            "monthly_usd": "37821.42",
+            "effective_usd": "0.06911810",
+            "available_it_mw": "1.66666667",
+            "meter": "facility"
+          },
+          "offer": "GAMMA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "e1461585671928c89bee30036716a9be964112f15f6cdff48725d9150d6839c6"
+      }
+    ]
+  },
+  {
+    "title": "04 \u00b7 Old revision",
+    "label": "Valid historical proof, superseded",
+    "description": "Replaying the original bundle still works cryptographically; the evidence timeline now requires revision 2.",
+    "items": [
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "alpha-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "585313243c0c144f1599f14d960e8e278868798d8240ce2216e8847737848e4b",
+            "receipt_id": "qr_fe1f45cb86b441dc86216826",
+            "object_id": "sha256-42018e1715158e81a2459944b7706b06e6a482eafc8eaa36f30b5425474cf717"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "74be72859e7eed44951f9693781fb02761472432c9276a5d95fa81b005cb18c7",
+            "receipt_id": "qr_200960d299634ad09f580c04",
+            "object_id": "sha256-3c981f0ccecc4c2bfb1360448f1f83d6c606b94c0a9e9c451745664200a56ecc"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "edee27dcecdc4b636d121167493bfe3a9906d3960868d0ce839c96833d5d36c5",
+            "receipt_id": "qr_889934e6b0944b9e90ab8179",
+            "object_id": "sha256-7d21a18d8b36f7fe391d9f494e9148e1bebc1221f5e856a9ff801f358c207ab0"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "HOLD",
+          "reasons": [
+            "SUPERSEDED_REVISION"
+          ],
+          "metrics": null,
+          "offer": "ALPHA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "a67757e0385e0df9d47d1e66437ae966c56acc7e49eb196e7a34f86bef5a6aa6"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "beta-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "c5ed048576678691c0fa1cd1c36586705c0f337176134c5a178b823661891cf8",
+            "receipt_id": "qr_d947dee69a964ef7820f64ef",
+            "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "f96a80f1672488d8c409eab57dc2d4be00232748532a2de25a36269e8c1e3fde",
+            "receipt_id": "qr_de03fc868a244eb5b7811dcf",
+            "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "7e448b412dadfc893766d76ab1ef86ad18e22c19302164709b4b2b6428943f52",
+            "receipt_id": "qr_4bd081999aa5454a8b649172",
+            "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REVIEW",
+          "reasons": [
+            "ALL_MODELED_GATES_PASSED"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "547200.000",
+            "monthly_usd": "29954.40",
+            "effective_usd": "0.05474123",
+            "available_it_mw": "1.18181818",
+            "meter": "it"
+          },
+          "offer": "BETA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "634ff85d430e699f789d7e0b6e8be560ab25a15ea0112a6b12815f471a092e14"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "gamma-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "89a91282f4889c637d9618e567663790d24301e726fcf49a1afbcbaa78b82570",
+            "receipt_id": "qr_9396ab77588849f384644cc0",
+            "object_id": "sha256-5f7e3d05aaf71551f1f8af4073c06a98b10db253eef0bd68d8219022eafe4ed0"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1c544c312dd8a38a34f4b940f57ee34f57da891961a371616c7f5f00ee1003a6",
+            "receipt_id": "qr_a45fa74e49484c7fb80d2350",
+            "object_id": "sha256-60baa77d7fa209d03b6a498bde182d9da33361959913cd6dded6823ffecad5fa"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "ca34c567c31659d825849a11d85c56341feea069100bcad67a6408fe285c9403",
+            "receipt_id": "qr_93513d36209f4e279e3c6bc2",
+            "object_id": "sha256-f4304504fec6343f2b7f3e09ef1d8447457cbdb2d2103512e62ace03a741d764"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "ABOVE_BUDGET"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "656640.00000",
+            "monthly_usd": "37821.42",
+            "effective_usd": "0.06911810",
+            "available_it_mw": "1.66666667",
+            "meter": "facility"
+          },
+          "offer": "GAMMA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "e1461585671928c89bee30036716a9be964112f15f6cdff48725d9150d6839c6"
+      }
+    ]
+  },
+  {
+    "title": "05 \u00b7 Tighter budget",
+    "label": "Same data, different request",
+    "description": "The client lowers the maximum rate to 5.5 cents per delivered IT kWh. The same proof does not establish the same decision.",
+    "items": [
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "alpha-r2",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.055",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "7cc623417b6a62cf525e84d0dba6b47a052f6b31b0b451b140abb2951a5824a8",
+            "receipt_id": "qr_2add99e9f8c84d7893556b4f",
+            "object_id": "sha256-71c49c3711b9474ca59a7f3b711364385902fd3df51c80eb6770d4c66a9ecf38"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1e6001c7f0991c9a754ad19d31732183e9dd2cfdd64c1daef60b3fa3075c7004",
+            "receipt_id": "qr_626749f5d9c14086a2b7f746",
+            "object_id": "sha256-1b5c815e2935aa20928719208b32c9af442fe787369d019c0a80e00278f48ee6"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "e385f72b93a4932a0c6cd84e3b9b6350a6c5de4efb9deba54a4d4094f8c061c9",
+            "receipt_id": "qr_4648021714e64be8aac03515",
+            "object_id": "sha256-56beb4aa9c196341319e627481a85b295dfa135d62cc9a4f5d3b531ceef1644c"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "ABOVE_BUDGET"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "612864.00000",
+            "monthly_usd": "32288.83",
+            "effective_usd": "0.05900737",
+            "available_it_mw": "1.25000000",
+            "meter": "facility"
+          },
+          "offer": "ALPHA",
+          "revision": 2
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "9e615ee589ea333bccf6680881690f8e3b66fcc66536a4c6d30dbbe4a32c3fcd"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "beta-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.055",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "c5ed048576678691c0fa1cd1c36586705c0f337176134c5a178b823661891cf8",
+            "receipt_id": "qr_d947dee69a964ef7820f64ef",
+            "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "f96a80f1672488d8c409eab57dc2d4be00232748532a2de25a36269e8c1e3fde",
+            "receipt_id": "qr_de03fc868a244eb5b7811dcf",
+            "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "7e448b412dadfc893766d76ab1ef86ad18e22c19302164709b4b2b6428943f52",
+            "receipt_id": "qr_4bd081999aa5454a8b649172",
+            "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REVIEW",
+          "reasons": [
+            "ALL_MODELED_GATES_PASSED"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "547200.000",
+            "monthly_usd": "29954.40",
+            "effective_usd": "0.05474123",
+            "available_it_mw": "1.18181818",
+            "meter": "it"
+          },
+          "offer": "BETA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "45fa55701aa37ed2ea86cdf29af622216665f1021a51f5e781aca253fa322298"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "gamma-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.055",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "89a91282f4889c637d9618e567663790d24301e726fcf49a1afbcbaa78b82570",
+            "receipt_id": "qr_9396ab77588849f384644cc0",
+            "object_id": "sha256-5f7e3d05aaf71551f1f8af4073c06a98b10db253eef0bd68d8219022eafe4ed0"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1c544c312dd8a38a34f4b940f57ee34f57da891961a371616c7f5f00ee1003a6",
+            "receipt_id": "qr_a45fa74e49484c7fb80d2350",
+            "object_id": "sha256-60baa77d7fa209d03b6a498bde182d9da33361959913cd6dded6823ffecad5fa"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "ca34c567c31659d825849a11d85c56341feea069100bcad67a6408fe285c9403",
+            "receipt_id": "qr_93513d36209f4e279e3c6bc2",
+            "object_id": "sha256-f4304504fec6343f2b7f3e09ef1d8447457cbdb2d2103512e62ace03a741d764"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "ABOVE_BUDGET"
+          ],
+          "metrics": {
+            "it_kwh": "547200.000",
+            "billed_kwh": "656640.00000",
+            "monthly_usd": "37821.42",
+            "effective_usd": "0.06911810",
+            "available_it_mw": "1.66666667",
+            "meter": "facility"
+          },
+          "offer": "GAMMA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "faf68f239e692438ce6c3ff46835a3746414655387d8eace2ae55c5fd3a1d232"
+      }
+    ]
+  },
+  {
+    "title": "06 \u00b7 Larger requirement",
+    "label": "1.5 MW at same dates",
+    "description": "The requested IT capacity increases; low advertised energy rates cannot overcome an insufficient capacity ledger.",
+    "items": [
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "alpha-r2",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1.5",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "7cc623417b6a62cf525e84d0dba6b47a052f6b31b0b451b140abb2951a5824a8",
+            "receipt_id": "qr_2add99e9f8c84d7893556b4f",
+            "object_id": "sha256-71c49c3711b9474ca59a7f3b711364385902fd3df51c80eb6770d4c66a9ecf38"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1e6001c7f0991c9a754ad19d31732183e9dd2cfdd64c1daef60b3fa3075c7004",
+            "receipt_id": "qr_626749f5d9c14086a2b7f746",
+            "object_id": "sha256-1b5c815e2935aa20928719208b32c9af442fe787369d019c0a80e00278f48ee6"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "e385f72b93a4932a0c6cd84e3b9b6350a6c5de4efb9deba54a4d4094f8c061c9",
+            "receipt_id": "qr_4648021714e64be8aac03515",
+            "object_id": "sha256-56beb4aa9c196341319e627481a85b295dfa135d62cc9a4f5d3b531ceef1644c"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "INSUFFICIENT_IT_CAPACITY"
+          ],
+          "metrics": {
+            "it_kwh": "820800.0000",
+            "billed_kwh": "919296.000000",
+            "monthly_usd": "43933.25",
+            "effective_usd": "0.05352491",
+            "available_it_mw": "1.25000000",
+            "meter": "facility"
+          },
+          "offer": "ALPHA",
+          "revision": 2
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "ddcada99441420f4171b40df9738ecfd17605b7e61c556b915dd0b590b2c035e"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "beta-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1.5",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "c5ed048576678691c0fa1cd1c36586705c0f337176134c5a178b823661891cf8",
+            "receipt_id": "qr_d947dee69a964ef7820f64ef",
+            "object_id": "sha256-bd405a898d33b8e75c616df8bf7c0957ec05bb3a181e1f4d5fb7101234768a02"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "f96a80f1672488d8c409eab57dc2d4be00232748532a2de25a36269e8c1e3fde",
+            "receipt_id": "qr_de03fc868a244eb5b7811dcf",
+            "object_id": "sha256-74cc93f5b4438a9283e46e96c50c8deefe24dcba372344def8874e77888a4067"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "7e448b412dadfc893766d76ab1ef86ad18e22c19302164709b4b2b6428943f52",
+            "receipt_id": "qr_4bd081999aa5454a8b649172",
+            "object_id": "sha256-d2a939668964d13ab7a13291d3ae63e438f4bb4f4b3ef2bc528714b64f3693a1"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REJECT",
+          "reasons": [
+            "INSUFFICIENT_IT_CAPACITY"
+          ],
+          "metrics": {
+            "it_kwh": "820800.0000",
+            "billed_kwh": "820800.0000",
+            "monthly_usd": "44181.60",
+            "effective_usd": "0.05382749",
+            "available_it_mw": "1.18181818",
+            "meter": "it"
+          },
+          "offer": "BETA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "fd2bbcc4a94969c6102783adee09edec27793f2a12173a4be50c63e11032f43e"
+      },
+      {
+        "schema": "power-passport-review-v2",
+        "slug": "gamma-r1",
+        "request": {
+          "as_of": "2026-12-31",
+          "service_from": "2027-01-01",
+          "service_until": "2030-01-01",
+          "it_mw": "1.5",
+          "hours": 720,
+          "availability": "0.95",
+          "utilization": "0.8",
+          "max_effective_usd": "0.06",
+          "horizon_months": 36
+        },
+        "pins": {
+          "commercial": {
+            "image_sha256": "a09e1fa2d52502ca06d9bd72249771179ae7cb5ef3af8e3c5b966f9379f8b10a",
+            "state_root": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+            "receipt_sha256": "89a91282f4889c637d9618e567663790d24301e726fcf49a1afbcbaa78b82570",
+            "receipt_id": "qr_9396ab77588849f384644cc0",
+            "object_id": "sha256-5f7e3d05aaf71551f1f8af4073c06a98b10db253eef0bd68d8219022eafe4ed0"
+          },
+          "capacity": {
+            "image_sha256": "9838ac7954defce4e050394fb9c61003726f8b5736af1812ee4261d80c96ced9",
+            "state_root": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+            "receipt_sha256": "1c544c312dd8a38a34f4b940f57ee34f57da891961a371616c7f5f00ee1003a6",
+            "receipt_id": "qr_a45fa74e49484c7fb80d2350",
+            "object_id": "sha256-60baa77d7fa209d03b6a498bde182d9da33361959913cd6dded6823ffecad5fa"
+          },
+          "evidence": {
+            "image_sha256": "42ae31afb2b7ca95ac00b7e99bc5856ae43768f6331735404c632669cf5e90ad",
+            "state_root": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+            "receipt_sha256": "ca34c567c31659d825849a11d85c56341feea069100bcad67a6408fe285c9403",
+            "receipt_id": "qr_93513d36209f4e279e3c6bc2",
+            "object_id": "sha256-f4304504fec6343f2b7f3e09ef1d8447457cbdb2d2103512e62ace03a741d764"
+          }
+        },
+        "release_manifest_sha256": "702d2022da2afed647bab69d996e43026d758b8131c85c1e06b0e1bd91ec700f",
+        "decision": {
+          "status": "REVIEW",
+          "reasons": [
+            "ALL_MODELED_GATES_PASSED"
+          ],
+          "metrics": {
+            "it_kwh": "820800.0000",
+            "billed_kwh": "984960.000000",
+            "monthly_usd": "47671.02",
+            "effective_usd": "0.05807873",
+            "available_it_mw": "1.66666667",
+            "meter": "facility"
+          },
+          "offer": "GAMMA",
+          "revision": 1
+        },
+        "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+        "decision_digest": "a89a4fb67e824b27851c2a13d43849154ae6405684bb7fba0029019d4201c730"
+      }
+    ]
+  }
+]

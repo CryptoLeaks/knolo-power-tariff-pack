@@ -1,0 +1,138 @@
+{
+  "alpha-r1": {
+    "commercial": {
+      "offer": "ALPHA",
+      "revision": 1,
+      "rate": "0.038",
+      "meter": "facility",
+      "pue": "1.12",
+      "rent": "9000",
+      "capex": "0",
+      "capex_months": 36,
+      "other_monthly": "0",
+      "currency": "USD",
+      "horizon_months": 36
+    },
+    "capacity": {
+      "offer": "ALPHA",
+      "revision": 1,
+      "facility_mw": "2",
+      "committed_mw": "0.4",
+      "reserved_mw": "0.2",
+      "confirmed": false,
+      "ready_from": "2027-01-01",
+      "ready_until": "2030-01-01"
+    },
+    "evidence": {
+      "offer": "ALPHA",
+      "revision": 1,
+      "issuer": "Fictional Alpha",
+      "issued": "2026-12-20",
+      "expires": "2027-01-07",
+      "permission": true,
+      "independent_capacity": false
+    }
+  },
+  "alpha-r2": {
+    "commercial": {
+      "offer": "ALPHA",
+      "revision": 2,
+      "rate": "0.038",
+      "meter": "facility",
+      "pue": "1.12",
+      "rent": "9000",
+      "capex": "0",
+      "capex_months": 36,
+      "other_monthly": "0",
+      "currency": "USD",
+      "horizon_months": 36
+    },
+    "capacity": {
+      "offer": "ALPHA",
+      "revision": 2,
+      "facility_mw": "2",
+      "committed_mw": "0.4",
+      "reserved_mw": "0.2",
+      "confirmed": true,
+      "ready_from": "2027-01-01",
+      "ready_until": "2030-01-01"
+    },
+    "evidence": {
+      "offer": "ALPHA",
+      "revision": 2,
+      "issuer": "Fictional Alpha",
+      "issued": "2026-12-28",
+      "expires": "2027-01-07",
+      "permission": true,
+      "independent_capacity": true
+    }
+  },
+  "beta-r1": {
+    "commercial": {
+      "offer": "BETA",
+      "revision": 1,
+      "rate": "0.052",
+      "meter": "it",
+      "pue": "1.10",
+      "rent": "1500",
+      "capex": "0",
+      "capex_months": 36,
+      "other_monthly": "0",
+      "currency": "USD",
+      "horizon_months": 36
+    },
+    "capacity": {
+      "offer": "BETA",
+      "revision": 1,
+      "facility_mw": "2",
+      "committed_mw": "0.5",
+      "reserved_mw": "0.2",
+      "confirmed": true,
+      "ready_from": "2027-01-01",
+      "ready_until": "2030-01-01"
+    },
+    "evidence": {
+      "offer": "BETA",
+      "revision": 1,
+      "issuer": "Fictional Beta",
+      "issued": "2026-12-20",
+      "expires": "2027-01-07",
+      "permission": true,
+      "independent_capacity": true
+    }
+  },
+  "gamma-r1": {
+    "commercial": {
+      "offer": "GAMMA",
+      "revision": 1,
+      "rate": "0.030",
+      "meter": "facility",
+      "pue": "1.20",
+      "rent": "8000",
+      "capex": "350000",
+      "capex_months": 36,
+      "other_monthly": "400",
+      "currency": "USD",
+      "horizon_months": 36
+    },
+    "capacity": {
+      "offer": "GAMMA",
+      "revision": 1,
+      "facility_mw": "3",
+      "committed_mw": "0.8",
+      "reserved_mw": "0.2",
+      "confirmed": true,
+      "ready_from": "2027-01-01",
+      "ready_until": "2030-01-01"
+    },
+    "evidence": {
+      "offer": "GAMMA",
+      "revision": 1,
+      "issuer": "Fictional Gamma",
+      "issued": "2026-12-20",
+      "expires": "2027-01-07",
+      "permission": true,
+      "independent_capacity": true
+    }
+  }
+}

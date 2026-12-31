@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "capacity",
+      "objectId": "sha256-3c981f0ccecc4c2bfb1360448f1f83d6c606b94c0a9e9c451745664200a56ecc",
+      "kind": "chunk",
+      "excerpt": "source: skills/alpha-r1/SKILL.md\nlocator: lines 5-9\n\n# passport-capacity-alpha-r1\nSynthetic example, not real capacity, price, authorization or offer.\nRECORD {\"committed_mw\":\"0.4\",\"confirmed\":false,\"facility_mw\":\"2\",\"offer\":\"ALPHA\",\"ready_from\":\"2027-01-01\",\"ready_until\":\"2030-01-01\",\"reserved_mw\":\"0.2\",\"revision\":1}\nRULE Available IT MW = (facility MW minus committed MW minus reserved MW) divided by PUE. Require independent confirmation covering the full requested period. Never add non-concurrent availability or count gross, planned or already committed power as spare. Insufficient verified capacity is REJECT; missing confirmation is HOLD.",
+      "start": 0,
+      "end": 648,
+      "stateRoot": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+      "planRoot": "sha256-9ce3a1dbe43704df8e6c6200ca12f7249dae1d408082e7bda6aad5a565d1737a",
+      "resultRoot": "sha256-d2cde208268235f1fb754e5cbdfec682d1ca4dec10fa6a9a8471464f6f43e36f",
+      "receiptId": "qr_200960d299634ad09f580c04",
+      "match": "all"
+    },
+    {
+      "imageId": "capacity",
+      "objectId": "sha256-f4bed718928948665369f74d4981b50f3ecf9ce1a86fd2715448b70945f0171e",
+      "kind": "chunk",
+      "excerpt": "source: skills/alpha-r1/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-capacity-alpha-r1\ndescription: Fictional Power Passport capacity decision evidence.\n---",
+      "start": 0,
+      "end": 159,
+      "stateRoot": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+      "planRoot": "sha256-9ce3a1dbe43704df8e6c6200ca12f7249dae1d408082e7bda6aad5a565d1737a",
+      "resultRoot": "sha256-d2cde208268235f1fb754e5cbdfec682d1ca4dec10fa6a9a8471464f6f43e36f",
+      "receiptId": "qr_200960d299634ad09f580c04",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "capacity",
+      "receiptId": "qr_200960d299634ad09f580c04",
+      "stateRoot": "sha256-b538690c62f01665a68a8d368a15d8e335e70cb465bbc42b3c89af3520f41c66",
+      "planRoot": "sha256-9ce3a1dbe43704df8e6c6200ca12f7249dae1d408082e7bda6aad5a565d1737a",
+      "resultRoot": "sha256-d2cde208268235f1fb754e5cbdfec682d1ca4dec10fa6a9a8471464f6f43e36f",
+      "match": "all"
+    }
+  ]
+}

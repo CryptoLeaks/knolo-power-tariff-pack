@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "evidence",
+      "objectId": "sha256-56beb4aa9c196341319e627481a85b295dfa135d62cc9a4f5d3b531ceef1644c",
+      "kind": "chunk",
+      "excerpt": "source: skills/alpha-r2/SKILL.md\nlocator: lines 5-9\n\n# passport-evidence-alpha-r2\nSynthetic example, not real capacity, price, authorization or offer.\nRECORD {\"expires\":\"2027-01-07\",\"independent_capacity\":true,\"issued\":\"2026-12-28\",\"issuer\":\"Fictional Alpha\",\"offer\":\"ALPHA\",\"permission\":true,\"revision\":2}\nRULE Require offer and immutable revision binding for all records. Verify package pins, query, returned object and content; then independently recompute the business decision. Missing, future, expired, conflicting, unauthorized, or superseded evidence yields HOLD. A genuine Knolo receipt authenticates retrieval, not external supplier truth.",
+      "start": 0,
+      "end": 649,
+      "stateRoot": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+      "planRoot": "sha256-f47e582694185c389bea019cc0cc41ab2671ea51bda18fab8ce3af8e18b4e64e",
+      "resultRoot": "sha256-8844a4c131f98a76a84875cd72f8d0b979385bc742b3794e8835c6a40787501c",
+      "receiptId": "qr_4648021714e64be8aac03515",
+      "match": "all"
+    },
+    {
+      "imageId": "evidence",
+      "objectId": "sha256-913dc1b46e15696da8cb2aa682bb69866646d8eef51fea3f25f430df5be5ec25",
+      "kind": "chunk",
+      "excerpt": "source: skills/alpha-r2/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-evidence-alpha-r2\ndescription: Fictional Power Passport evidence decision evidence.\n---",
+      "start": 0,
+      "end": 159,
+      "stateRoot": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+      "planRoot": "sha256-f47e582694185c389bea019cc0cc41ab2671ea51bda18fab8ce3af8e18b4e64e",
+      "resultRoot": "sha256-8844a4c131f98a76a84875cd72f8d0b979385bc742b3794e8835c6a40787501c",
+      "receiptId": "qr_4648021714e64be8aac03515",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "evidence",
+      "receiptId": "qr_4648021714e64be8aac03515",
+      "stateRoot": "sha256-e21023cb6e52f3f226a8df972711a39f0ec99c34153e7099460feb0e6337168a",
+      "planRoot": "sha256-f47e582694185c389bea019cc0cc41ab2671ea51bda18fab8ce3af8e18b4e64e",
+      "resultRoot": "sha256-8844a4c131f98a76a84875cd72f8d0b979385bc742b3794e8835c6a40787501c",
+      "match": "all"
+    }
+  ]
+}

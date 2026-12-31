@@ -31,3 +31,7 @@ A receipt proves retrieval integrity and authorization/replay, not commercial tr
 
 ## License and disclosure
 Apache-2.0; see LICENSE. Submitted by CryptoLeaks for Lane 3 of the Knolo Open-Source Challenge. OpenAI assisted with constructing, testing and documenting this synthetic pack. No customer material, private memory, credentials, or transcripts are included.
+
+## V2 upgrade: Power Passport
+
+[Power Passport, the Evidence-to-Decision Engine](v2/README.md) extends this same Lane 3 entry with three separately mounted knowledge images, twelve actual Knolo query receipts, independent decision verification and six offline judge scenarios. [Open the offline demo source](v2/demo/index.html) or download it and open locally. The original V1 image and receipt above remain unchanged. All offers are fictional and all tests are local.

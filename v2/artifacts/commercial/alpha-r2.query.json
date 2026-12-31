@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "commercial",
+      "objectId": "sha256-71c49c3711b9474ca59a7f3b711364385902fd3df51c80eb6770d4c66a9ecf38",
+      "kind": "chunk",
+      "excerpt": "source: skills/alpha-r2/SKILL.md\nlocator: lines 5-9\n\n# passport-commercial-alpha-r2\nSynthetic example, not real capacity, price, authorization or offer.\nRECORD {\"capex\":\"0\",\"capex_months\":36,\"currency\":\"USD\",\"horizon_months\":36,\"meter\":\"facility\",\"offer\":\"ALPHA\",\"other_monthly\":\"0\",\"pue\":\"1.12\",\"rate\":\"0.038\",\"rent\":\"9000\",\"revision\":2}\nRULE Normalize USD/kWh against delivered IT energy. Multiply IT energy by PUE only when billed at facility meter. Add rent, monthly fixed fees, and straight-line CAPEX over the specified commercial horizon. Do not call this discounted cash flow. Zero output is a HOLD; currency mismatch or unknown meter is a HOLD; never silently assume omitted fees are zero.",
+      "start": 0,
+      "end": 698,
+      "stateRoot": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+      "planRoot": "sha256-82d2eb9c6372715a826ebacb7edfe08c0a797de27a75655afe3023769b24513b",
+      "resultRoot": "sha256-28113c6e7fc1664f8fbadfba0c3cf349ccf72efe08c48747c459fea83b5ffcc8",
+      "receiptId": "qr_2add99e9f8c84d7893556b4f",
+      "match": "all"
+    },
+    {
+      "imageId": "commercial",
+      "objectId": "sha256-7d3e2fa1c9536867d51198da4bf82a693a611e556fc88a325cac33ae92f9a1cd",
+      "kind": "chunk",
+      "excerpt": "source: skills/alpha-r2/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-commercial-alpha-r2\ndescription: Fictional Power Passport commercial decision evidence.\n---",
+      "start": 0,
+      "end": 163,
+      "stateRoot": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+      "planRoot": "sha256-82d2eb9c6372715a826ebacb7edfe08c0a797de27a75655afe3023769b24513b",
+      "resultRoot": "sha256-28113c6e7fc1664f8fbadfba0c3cf349ccf72efe08c48747c459fea83b5ffcc8",
+      "receiptId": "qr_2add99e9f8c84d7893556b4f",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "commercial",
+      "receiptId": "qr_2add99e9f8c84d7893556b4f",
+      "stateRoot": "sha256-b6c2a4924dcec46a2bf799a47b2e308d864e2922c26ea254d3e5180477645a3e",
+      "planRoot": "sha256-82d2eb9c6372715a826ebacb7edfe08c0a797de27a75655afe3023769b24513b",
+      "resultRoot": "sha256-28113c6e7fc1664f8fbadfba0c3cf349ccf72efe08c48747c459fea83b5ffcc8",
+      "match": "all"
+    }
+  ]
+}
