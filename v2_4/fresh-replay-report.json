@@ -1,0 +1,168 @@
+{
+  "queries_verified": 6,
+  "receipts": [
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-68b1e53cf0de2f1e6a75177720b08fd3886d2b63bf74e167f4355064aa6dfdaf",
+        "pack": {
+          "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+          "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_a0c0d5296711401aa90227fd",
+        "redactedCaller": false,
+        "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-8a681f44230eb0fe1bc63b9c3bfe71b4f71b3b24566dc02368697becc35d474f",
+      "query": "passport-temporal-rights-east-control",
+      "receipt_sha256": "68b1e53cf0de2f1e6a75177720b08fd3886d2b63bf74e167f4355064aa6dfdaf",
+      "record_verified": true,
+      "slug": "east-control"
+    },
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-17bd11bd02bca02566315aeae5c1b07a5fb0b0ebac44b9f02ecf62b3c82ed14f",
+        "pack": {
+          "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+          "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_636993a431384a8098b078f3",
+        "redactedCaller": false,
+        "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-8575ac805cf65ce64cc294f2bf8cc78638db67c4143e73f323d9ce306783ba46",
+      "query": "passport-temporal-rights-east-land",
+      "receipt_sha256": "17bd11bd02bca02566315aeae5c1b07a5fb0b0ebac44b9f02ecf62b3c82ed14f",
+      "record_verified": true,
+      "slug": "east-land"
+    },
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-0199b7e4985028a77cd86b974f57a2b4b8e6f46b1a0cf5429eb6b9fc2db765ee",
+        "pack": {
+          "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+          "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_5783685b4b6e474380b7c54f",
+        "redactedCaller": false,
+        "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-d044138c6f367fdbb1c1f26b7d8b2c4e9ab093475c73464f194132209e358780",
+      "query": "passport-temporal-rights-east-utility",
+      "receipt_sha256": "0199b7e4985028a77cd86b974f57a2b4b8e6f46b1a0cf5429eb6b9fc2db765ee",
+      "record_verified": true,
+      "slug": "east-utility"
+    },
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-74fbf4cde9bc05a9a70c3dff6a161ac7a17e15227292517c547c65146a57d88e",
+        "pack": {
+          "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+          "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_7f8c78f34c204bff8b52447c",
+        "redactedCaller": false,
+        "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-a0c77603cd265be8894271c1d841dda6f0c5170e5914ed5cbd80ca0fec998d76",
+      "query": "passport-temporal-rights-west-control",
+      "receipt_sha256": "74fbf4cde9bc05a9a70c3dff6a161ac7a17e15227292517c547c65146a57d88e",
+      "record_verified": true,
+      "slug": "west-control"
+    },
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-17e48af76e6dd78270eaadfcaee745b5cf5ce1949d40f8d1fc0017ea35ff1e04",
+        "pack": {
+          "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+          "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_6206adba68ee44e1857845b4",
+        "redactedCaller": false,
+        "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-487ab48c3240841d91c1a39a7bd3ef54aed4770127341dfa748bb2b7996029b2",
+      "query": "passport-temporal-rights-west-land",
+      "receipt_sha256": "17e48af76e6dd78270eaadfcaee745b5cf5ce1949d40f8d1fc0017ea35ff1e04",
+      "record_verified": true,
+      "slug": "west-land"
+    },
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-ab4ad1e6fbb391f047fb4cb691497c23345fe23a5362ed677a18687ceeecf0e9",
+        "pack": {
+          "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+          "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_1799b4455ec2455ab838debc",
+        "redactedCaller": false,
+        "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-4d17ff269d7168fe17156b4ab941952039287924da53e853f4b4cfd560e5c016",
+      "query": "passport-temporal-rights-west-utility",
+      "receipt_sha256": "ab4ad1e6fbb391f047fb4cb691497c23345fe23a5362ed677a18687ceeecf0e9",
+      "record_verified": true,
+      "slug": "west-utility"
+    }
+  ],
+  "status": "PASS"
+}

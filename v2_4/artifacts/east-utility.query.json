@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 163,
+      "excerpt": "source: skills/east-utility/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-temporal-rights-east-utility\ndescription: Fictional time-scoped authority evidence.\n---",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-5d9a2d46aacd56a7652c19d021b254bb49d97e7478cefc521f7418d673a9e86b",
+      "planRoot": "sha256-cbcddb06d401e08bb6f3ca593ab1598646b6a15daea5d938d70b82165dc9414e",
+      "receiptId": "qr_32988c0aeeb8404399ac851a",
+      "resultRoot": "sha256-43499d2b7fbb0a74a9d3a3209bb27d8f93d0b79e6370b879bd9d1552609dcbe0",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    },
+    {
+      "end": 464,
+      "excerpt": "source: skills/east-utility/SKILL.md\nlocator: lines 5-8\n\n# passport-temporal-rights-east-utility\nRECORD {\"assignment\":\"verified\",\"confirmed\":true,\"expires\":\"2027-01-08\",\"firm_mw\":\"2.4\",\"from\":\"2027-01-01\",\"holder\":\"east-host\",\"id\":\"east-utility\",\"interruptible_mw\":\"0.1\",\"issued\":\"2026-12-30\",\"kind\":\"utility\",\"planned_mw\":\"5\",\"pool\":\"east\",\"revision\":1,\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-d044138c6f367fdbb1c1f26b7d8b2c4e9ab093475c73464f194132209e358780",
+      "planRoot": "sha256-cbcddb06d401e08bb6f3ca593ab1598646b6a15daea5d938d70b82165dc9414e",
+      "receiptId": "qr_32988c0aeeb8404399ac851a",
+      "resultRoot": "sha256-43499d2b7fbb0a74a9d3a3209bb27d8f93d0b79e6370b879bd9d1552609dcbe0",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "temporal-rights",
+      "match": "all",
+      "planRoot": "sha256-cbcddb06d401e08bb6f3ca593ab1598646b6a15daea5d938d70b82165dc9414e",
+      "receiptId": "qr_32988c0aeeb8404399ac851a",
+      "resultRoot": "sha256-43499d2b7fbb0a74a9d3a3209bb27d8f93d0b79e6370b879bd9d1552609dcbe0",
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "version": 1
+}

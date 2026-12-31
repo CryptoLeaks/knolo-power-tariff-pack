@@ -53,3 +53,7 @@ Every previous release remains available unchanged.
 ### V2.3: separate authority and capacity proofs
 
 See [Power Passport 2.3](v2_3/README.md): physical feasibility does not establish control or firm legal delivery; two independent synthetic V5 packs compose into a rights-aware portfolio decision. Reproduce with `bash v2_3/reproduce.sh`. All prior release artifacts are preserved.
+
+### Power Passport V2.4 — time-scoped rights and false-certainty correction
+
+[V2.4](v2_4/README.md) corrects a documented temporal error in V2.3: a firm utility cap or operating denial cannot be extrapolated outside its evidence window. Two false REJECT cases become HOLD, while known shortfalls and overlapping denials are still rejected. The separate fictional V5 pack has six additional verified/cited MCP receipts, with 600 independently assessed oracle cases and six exact decision examples. `bash v2_4/reproduce.sh` reruns the complete prior and new QA. No real eligibility, permission or purchasing authority is inferred.

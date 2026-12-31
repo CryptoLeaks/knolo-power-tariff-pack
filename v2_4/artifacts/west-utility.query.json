@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 163,
+      "excerpt": "source: skills/west-utility/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-temporal-rights-west-utility\ndescription: Fictional time-scoped authority evidence.\n---",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-11cd0350dddfc78e46426d5871136b02c0bf9362eff1edefecad0b90dc8c68ba",
+      "planRoot": "sha256-094988f2797e1f1d8dc2624e5ffdd6602afbce200d40622c8df2e062784dd61a",
+      "receiptId": "qr_101eefd9bcd140329af4db86",
+      "resultRoot": "sha256-5a962dfc5c13adf40b114bf1d58e48ddcab45f012fc42fdd42d9c1618a7125bd",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    },
+    {
+      "end": 464,
+      "excerpt": "source: skills/west-utility/SKILL.md\nlocator: lines 5-8\n\n# passport-temporal-rights-west-utility\nRECORD {\"assignment\":\"verified\",\"confirmed\":true,\"expires\":\"2027-01-08\",\"firm_mw\":\"1.0\",\"from\":\"2027-01-01\",\"holder\":\"west-host\",\"id\":\"west-utility\",\"interruptible_mw\":\"0.1\",\"issued\":\"2026-12-30\",\"kind\":\"utility\",\"planned_mw\":\"7\",\"pool\":\"west\",\"revision\":1,\"until\":\"2027-01-10\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-4d17ff269d7168fe17156b4ab941952039287924da53e853f4b4cfd560e5c016",
+      "planRoot": "sha256-094988f2797e1f1d8dc2624e5ffdd6602afbce200d40622c8df2e062784dd61a",
+      "receiptId": "qr_101eefd9bcd140329af4db86",
+      "resultRoot": "sha256-5a962dfc5c13adf40b114bf1d58e48ddcab45f012fc42fdd42d9c1618a7125bd",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "temporal-rights",
+      "match": "all",
+      "planRoot": "sha256-094988f2797e1f1d8dc2624e5ffdd6602afbce200d40622c8df2e062784dd61a",
+      "receiptId": "qr_101eefd9bcd140329af4db86",
+      "resultRoot": "sha256-5a962dfc5c13adf40b114bf1d58e48ddcab45f012fc42fdd42d9c1618a7125bd",
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "version": 1
+}

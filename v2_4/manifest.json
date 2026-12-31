@@ -1,0 +1,138 @@
+{
+  "east-control": {
+    "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+    "object_id": "sha256-8a681f44230eb0fe1bc63b9c3bfe71b4f71b3b24566dc02368697becc35d474f",
+    "query": "passport-temporal-rights-east-control",
+    "receipt_id": "qr_c85f2c925ebf413b86225f5e",
+    "receipt_sha256": "6643bceab2ea57803df1540b283e7d57c3ea6bc0f375548d859c7ec146fb72f9",
+    "record": {
+      "confirmed": true,
+      "control": "denied",
+      "expires": "2027-01-08",
+      "from": "2027-01-01",
+      "id": "east-control",
+      "issued": "2026-12-30",
+      "kind": "control",
+      "operator": "east-host",
+      "permit": "verified",
+      "pool": "east",
+      "revision": 1,
+      "until": "2027-01-10"
+    },
+    "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+  },
+  "east-land": {
+    "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+    "object_id": "sha256-8575ac805cf65ce64cc294f2bf8cc78638db67c4143e73f323d9ce306783ba46",
+    "query": "passport-temporal-rights-east-land",
+    "receipt_id": "qr_eeda40ffa19040f2a68c5972",
+    "receipt_sha256": "6dc86491c7d6d3426b98f7e57e62d2c7edf83a60498d68fe8597f45a65d7a74a",
+    "record": {
+      "confirmed": true,
+      "expires": "2027-01-08",
+      "from": "2027-01-01",
+      "holder": "east-host",
+      "id": "east-land",
+      "issued": "2026-12-30",
+      "kind": "land",
+      "occupancy": "verified",
+      "pool": "east",
+      "revision": 1,
+      "tenure": "verified",
+      "until": "2027-02-01"
+    },
+    "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+  },
+  "east-utility": {
+    "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+    "object_id": "sha256-d044138c6f367fdbb1c1f26b7d8b2c4e9ab093475c73464f194132209e358780",
+    "query": "passport-temporal-rights-east-utility",
+    "receipt_id": "qr_32988c0aeeb8404399ac851a",
+    "receipt_sha256": "3dddb946c6536d4273e66de8712059e4787f7ba191a40ba5a2b3df00bef501c2",
+    "record": {
+      "assignment": "verified",
+      "confirmed": true,
+      "expires": "2027-01-08",
+      "firm_mw": "2.4",
+      "from": "2027-01-01",
+      "holder": "east-host",
+      "id": "east-utility",
+      "interruptible_mw": "0.1",
+      "issued": "2026-12-30",
+      "kind": "utility",
+      "planned_mw": "5",
+      "pool": "east",
+      "revision": 1,
+      "until": "2027-02-01"
+    },
+    "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+  },
+  "west-control": {
+    "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+    "object_id": "sha256-a0c77603cd265be8894271c1d841dda6f0c5170e5914ed5cbd80ca0fec998d76",
+    "query": "passport-temporal-rights-west-control",
+    "receipt_id": "qr_9573c51d68284ebcb7eee138",
+    "receipt_sha256": "c6add4c4141436b71b61a0357c6c4b4ca8030be38acf70222189cf528c55e1cf",
+    "record": {
+      "confirmed": true,
+      "control": "verified",
+      "expires": "2027-01-08",
+      "from": "2027-01-01",
+      "id": "west-control",
+      "issued": "2026-12-30",
+      "kind": "control",
+      "operator": "west-host",
+      "permit": "verified",
+      "pool": "west",
+      "revision": 1,
+      "until": "2027-02-01"
+    },
+    "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+  },
+  "west-land": {
+    "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+    "object_id": "sha256-487ab48c3240841d91c1a39a7bd3ef54aed4770127341dfa748bb2b7996029b2",
+    "query": "passport-temporal-rights-west-land",
+    "receipt_id": "qr_c18274effab34f1498f9f2a8",
+    "receipt_sha256": "a5150ab88a77865434fc56b37b04c577e9cde77c3fe194c652335ecaa542d1b0",
+    "record": {
+      "confirmed": true,
+      "expires": "2027-01-08",
+      "from": "2027-01-01",
+      "holder": "west-host",
+      "id": "west-land",
+      "issued": "2026-12-30",
+      "kind": "land",
+      "occupancy": "verified",
+      "pool": "west",
+      "revision": 1,
+      "tenure": "verified",
+      "until": "2027-02-01"
+    },
+    "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+  },
+  "west-utility": {
+    "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+    "object_id": "sha256-4d17ff269d7168fe17156b4ab941952039287924da53e853f4b4cfd560e5c016",
+    "query": "passport-temporal-rights-west-utility",
+    "receipt_id": "qr_101eefd9bcd140329af4db86",
+    "receipt_sha256": "4238aafe850103659a1efddad0f2f3bb6674c682365d9d753f85b8f6e0cece36",
+    "record": {
+      "assignment": "verified",
+      "confirmed": true,
+      "expires": "2027-01-08",
+      "firm_mw": "1.0",
+      "from": "2027-01-01",
+      "holder": "west-host",
+      "id": "west-utility",
+      "interruptible_mw": "0.1",
+      "issued": "2026-12-30",
+      "kind": "utility",
+      "planned_mw": "7",
+      "pool": "west",
+      "revision": 1,
+      "until": "2027-01-10"
+    },
+    "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+  }
+}

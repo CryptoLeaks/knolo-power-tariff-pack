@@ -1,0 +1,38 @@
+[
+  {
+    "name": "late-utility-gap",
+    "reason": "RIGHTS_OR_CAPACITY_UNRESOLVED_IN_REQUEST_WINDOW",
+    "v2_3": "REJECT",
+    "v2_4": "HOLD"
+  },
+  {
+    "name": "early-known-cap",
+    "reason": "KNOWN_CONSTRAINTS_EXCLUDE_ALL_ASSIGNMENTS",
+    "v2_3": "REJECT",
+    "v2_4": "REJECT"
+  },
+  {
+    "name": "early-covered-fit",
+    "reason": "FEASIBLE_WITH_FULL_WINDOW_RIGHTS",
+    "v2_3": "REVIEW",
+    "v2_4": "REVIEW"
+  },
+  {
+    "name": "expired-denial",
+    "reason": "RIGHTS_OR_CAPACITY_UNRESOLVED_IN_REQUEST_WINDOW",
+    "v2_3": "REJECT",
+    "v2_4": "HOLD"
+  },
+  {
+    "name": "overlaps-denial",
+    "reason": "KNOWN_CONSTRAINTS_EXCLUDE_ALL_ASSIGNMENTS",
+    "v2_3": "REJECT",
+    "v2_4": "REJECT"
+  },
+  {
+    "name": "crossing-small-load",
+    "reason": "RIGHTS_OR_CAPACITY_UNRESOLVED_IN_REQUEST_WINDOW",
+    "v2_3": "HOLD",
+    "v2_4": "HOLD"
+  }
+]

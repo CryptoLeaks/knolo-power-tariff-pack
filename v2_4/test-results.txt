@@ -1,0 +1,18 @@
+test_covered_denial_with_other_gap (test_temporal.TemporalTests.test_covered_denial_with_other_gap) ... ok
+test_denial_not_extrapolated (test_temporal.TemporalTests.test_denial_not_extrapolated) ... ok
+test_early_known_cap (test_temporal.TemporalTests.test_early_known_cap) ... ok
+test_halfopen_boundary_crossing (test_temporal.TemporalTests.test_halfopen_boundary_crossing) ... ok
+test_holder_mismatch_holds (test_temporal.TemporalTests.test_holder_mismatch_holds) ... ok
+test_independent_utility_window (test_temporal.TemporalTests.test_independent_utility_window) ... ok
+test_late_cap_not_extrapolated (test_temporal.TemporalTests.test_late_cap_not_extrapolated) ... ok
+test_no_approval_without_verified_rights (test_temporal.TemporalTests.test_no_approval_without_verified_rights) ... ok
+test_oracle_600 (test_temporal.TemporalTests.test_oracle_600) ... ok
+test_pending_assignment_never_approve (test_temporal.TemporalTests.test_pending_assignment_never_approve) ... ok
+test_prior_default_four_cases (test_temporal.TemporalTests.test_prior_default_four_cases) ... ok
+test_shared_capacity_remains_enforced (test_temporal.TemporalTests.test_shared_capacity_remains_enforced) ... ok
+test_stale_or_bad_rights (test_temporal.TemporalTests.test_stale_or_bad_rights) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.023s
+
+OK

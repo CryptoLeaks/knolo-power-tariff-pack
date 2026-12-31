@@ -1,0 +1,133 @@
+{
+  "decision": {
+    "assignment": null,
+    "option_scope": {
+      "solo": {
+        "c-r1": {
+          "scope": {
+            "control": "VERIFIED_FULL_WINDOW",
+            "land": "VERIFIED_FULL_WINDOW",
+            "utility": "INCOMPLETE_OR_PENDING_WINDOW"
+          },
+          "status": "HOLD"
+        }
+      }
+    },
+    "physical_status": "REVIEW",
+    "reason": "RIGHTS_OR_CAPACITY_UNRESOLVED_IN_REQUEST_WINDOW",
+    "status": "REVIEW",
+    "upper_bound_result": "REVIEW",
+    "verified_result": "REJECT"
+  },
+  "decision_digest": "f3f4e2314b878944f36e2aa506411758fa23ab115b83d2203fbf66b4bf7bc2d7",
+  "manifest_sha256": {
+    "capacity": "f17827be47522bbe7ee842d3af518128ff142e1b422eb874dfda2d034e2bee2b",
+    "temporal_rights": "b844b4bb180505a4218ca3bdb16b6250dad6f742fa28df939ab1a028ad0e46d8"
+  },
+  "pins": {
+    "capacity": {
+      "a-r1": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-94ad0d26c4ff8808b0510ac0437fcf6096e0a0ccd3a95451e5c3b4f792ea060a",
+        "receipt_id": "qr_a40084c6f19a4bb4939b4b62",
+        "receipt_sha256": "c25fd9b910100d00208a2628c238991811a4d8fbd4541bf2aa4989081449959f",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "b-r1": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-d0a7139334ec1169db428565fb3b4e7f8d2516708808a38d989bd646f9fc02b0",
+        "receipt_id": "qr_f894b67556294c789d28bd44",
+        "receipt_sha256": "2e93a1c16d8656eae827c307fecd9fcf78fe5681168b7574e5322f92b0e45dcc",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "c-r1": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-80cc7be904a546696f4529cc1439e0a012f5b4113a8833ba882aa2e03c22279b",
+        "receipt_id": "qr_90534111013140b9b1619011",
+        "receipt_sha256": "63deaaf9acfa2dba8d83abeeaae3eadb9af2a1624e7a44eadccecf1e617902d4",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "east": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-dc9879c435dd3bd655c1beb82d1192d8e55282af77e78c39bd91756b7a8d6354",
+        "receipt_id": "qr_fe4cff8880294937816d95c9",
+        "receipt_sha256": "0b4a2d36bfbf40d22d8cddb52010b10d9e63df451ea4bdd6700b32159d767028",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "registry": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-12dae5f0417a27b074f4ba99189979e4c545c2a47c32b83b90dab173598aed5a",
+        "receipt_id": "qr_303f24d0ec404ba4a5eb2634",
+        "receipt_sha256": "3650a767c27250d6a0c85e207a15913e1bc317e5ef82d4df8b39bd1615c8966b",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      },
+      "west": {
+        "image_sha256": "8a2d0905ae7ab1808854ffab6a63d7fc4cc64b51926110dc6714d8f4ab7544fd",
+        "object_id": "sha256-d146c33c55e0b574d282a6e23b37503c1124b08e4f4b2c48b7b97af2ee0d7f85",
+        "receipt_id": "qr_ccf1e5be4ef7473fa7ce66c7",
+        "receipt_sha256": "fb5cc77c9001964a0f017a220b29f99fb63e404f179f55099800a347786dcf17",
+        "state_root": "sha256-84fd4b6dded8320fcf737a2bfd9027202cb2385611cd9f70d2d71c522d6dbd5d"
+      }
+    },
+    "temporal_rights": {
+      "east-control": {
+        "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "object_id": "sha256-8a681f44230eb0fe1bc63b9c3bfe71b4f71b3b24566dc02368697becc35d474f",
+        "receipt_id": "qr_c85f2c925ebf413b86225f5e",
+        "receipt_sha256": "6643bceab2ea57803df1540b283e7d57c3ea6bc0f375548d859c7ec146fb72f9",
+        "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+      },
+      "east-land": {
+        "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "object_id": "sha256-8575ac805cf65ce64cc294f2bf8cc78638db67c4143e73f323d9ce306783ba46",
+        "receipt_id": "qr_eeda40ffa19040f2a68c5972",
+        "receipt_sha256": "6dc86491c7d6d3426b98f7e57e62d2c7edf83a60498d68fe8597f45a65d7a74a",
+        "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+      },
+      "east-utility": {
+        "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "object_id": "sha256-d044138c6f367fdbb1c1f26b7d8b2c4e9ab093475c73464f194132209e358780",
+        "receipt_id": "qr_32988c0aeeb8404399ac851a",
+        "receipt_sha256": "3dddb946c6536d4273e66de8712059e4787f7ba191a40ba5a2b3df00bef501c2",
+        "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+      },
+      "west-control": {
+        "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "object_id": "sha256-a0c77603cd265be8894271c1d841dda6f0c5170e5914ed5cbd80ca0fec998d76",
+        "receipt_id": "qr_9573c51d68284ebcb7eee138",
+        "receipt_sha256": "c6add4c4141436b71b61a0357c6c4b4ca8030be38acf70222189cf528c55e1cf",
+        "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+      },
+      "west-land": {
+        "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "object_id": "sha256-487ab48c3240841d91c1a39a7bd3ef54aed4770127341dfa748bb2b7996029b2",
+        "receipt_id": "qr_c18274effab34f1498f9f2a8",
+        "receipt_sha256": "a5150ab88a77865434fc56b37b04c577e9cde77c3fe194c652335ecaa542d1b0",
+        "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+      },
+      "west-utility": {
+        "image_sha256": "1468820dd5179be6349dc365d12ac9ce0cd5dce35ae5b6ff068d65199803f02e",
+        "object_id": "sha256-4d17ff269d7168fe17156b4ab941952039287924da53e853f4b4cfd560e5c016",
+        "receipt_id": "qr_101eefd9bcd140329af4db86",
+        "receipt_sha256": "4238aafe850103659a1efddad0f2f3bb6674c682365d9d753f85b8f6e0cece36",
+        "state_root": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+      }
+    }
+  },
+  "proof_status": "RECORD_AND_REPLAY_VERIFIED",
+  "request": {
+    "as_of": "2026-12-31",
+    "workloads": [
+      {
+        "from": "2027-01-20",
+        "id": "solo",
+        "it_mw": "1",
+        "options": [
+          "c-r1"
+        ],
+        "until": "2027-02-01"
+      }
+    ]
+  },
+  "schema": "power-passport-temporal-v2.4"
+}

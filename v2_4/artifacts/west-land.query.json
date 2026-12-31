@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 157,
+      "excerpt": "source: skills/west-land/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-temporal-rights-west-land\ndescription: Fictional time-scoped authority evidence.\n---",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-049fe7e238d86f96751ba6b57fceae4e64803fdc334e1b469553fb5d992a36c3",
+      "planRoot": "sha256-314b2282ff8110f9f58877cbe2339b34971fef5fb6d1ab4d36e5ee6b772e520a",
+      "receiptId": "qr_c18274effab34f1498f9f2a8",
+      "resultRoot": "sha256-b803473e03251430982bb09bb563d64c6759f0721455013150c7dbe9f63d1c56",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    },
+    {
+      "end": 413,
+      "excerpt": "source: skills/west-land/SKILL.md\nlocator: lines 5-8\n\n# passport-temporal-rights-west-land\nRECORD {\"confirmed\":true,\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"holder\":\"west-host\",\"id\":\"west-land\",\"issued\":\"2026-12-30\",\"kind\":\"land\",\"occupancy\":\"verified\",\"pool\":\"west\",\"revision\":1,\"tenure\":\"verified\",\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-487ab48c3240841d91c1a39a7bd3ef54aed4770127341dfa748bb2b7996029b2",
+      "planRoot": "sha256-314b2282ff8110f9f58877cbe2339b34971fef5fb6d1ab4d36e5ee6b772e520a",
+      "receiptId": "qr_c18274effab34f1498f9f2a8",
+      "resultRoot": "sha256-b803473e03251430982bb09bb563d64c6759f0721455013150c7dbe9f63d1c56",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "temporal-rights",
+      "match": "all",
+      "planRoot": "sha256-314b2282ff8110f9f58877cbe2339b34971fef5fb6d1ab4d36e5ee6b772e520a",
+      "receiptId": "qr_c18274effab34f1498f9f2a8",
+      "resultRoot": "sha256-b803473e03251430982bb09bb563d64c6759f0721455013150c7dbe9f63d1c56",
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "version": 1
+}

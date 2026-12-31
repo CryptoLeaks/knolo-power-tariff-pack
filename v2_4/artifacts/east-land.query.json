@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 413,
+      "excerpt": "source: skills/east-land/SKILL.md\nlocator: lines 5-8\n\n# passport-temporal-rights-east-land\nRECORD {\"confirmed\":true,\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"holder\":\"east-host\",\"id\":\"east-land\",\"issued\":\"2026-12-30\",\"kind\":\"land\",\"occupancy\":\"verified\",\"pool\":\"east\",\"revision\":1,\"tenure\":\"verified\",\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-8575ac805cf65ce64cc294f2bf8cc78638db67c4143e73f323d9ce306783ba46",
+      "planRoot": "sha256-d424cc04c3f29a8ccfd30008fb3f6cc2976fd8feb01dcbd23be4612cc32a7e36",
+      "receiptId": "qr_eeda40ffa19040f2a68c5972",
+      "resultRoot": "sha256-334150d0837d3bc5a0784ab539a76f98d39f6d7e5d805f8f21d589079eb7de09",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    },
+    {
+      "end": 157,
+      "excerpt": "source: skills/east-land/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-temporal-rights-east-land\ndescription: Fictional time-scoped authority evidence.\n---",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-8eddb063416c9a77889d5652716cd508a296ff2c02fbbe536db066cd2e9ea891",
+      "planRoot": "sha256-d424cc04c3f29a8ccfd30008fb3f6cc2976fd8feb01dcbd23be4612cc32a7e36",
+      "receiptId": "qr_eeda40ffa19040f2a68c5972",
+      "resultRoot": "sha256-334150d0837d3bc5a0784ab539a76f98d39f6d7e5d805f8f21d589079eb7de09",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "temporal-rights",
+      "match": "all",
+      "planRoot": "sha256-d424cc04c3f29a8ccfd30008fb3f6cc2976fd8feb01dcbd23be4612cc32a7e36",
+      "receiptId": "qr_eeda40ffa19040f2a68c5972",
+      "resultRoot": "sha256-334150d0837d3bc5a0784ab539a76f98d39f6d7e5d805f8f21d589079eb7de09",
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "version": 1
+}

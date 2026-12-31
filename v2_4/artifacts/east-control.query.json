@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 423,
+      "excerpt": "source: skills/east-control/SKILL.md\nlocator: lines 5-8\n\n# passport-temporal-rights-east-control\nRECORD {\"confirmed\":true,\"control\":\"denied\",\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"id\":\"east-control\",\"issued\":\"2026-12-30\",\"kind\":\"control\",\"operator\":\"east-host\",\"permit\":\"verified\",\"pool\":\"east\",\"revision\":1,\"until\":\"2027-01-10\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-8a681f44230eb0fe1bc63b9c3bfe71b4f71b3b24566dc02368697becc35d474f",
+      "planRoot": "sha256-f3d950a1f86b32815f25cc71922fdd417eac4e13ded505b014bb3b5a3f1d8949",
+      "receiptId": "qr_c85f2c925ebf413b86225f5e",
+      "resultRoot": "sha256-4566dbc8ddbb5b44aeb6601de7a1f865ef0fa63565419ad132c32995e17827fc",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    },
+    {
+      "end": 163,
+      "excerpt": "source: skills/east-control/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-temporal-rights-east-control\ndescription: Fictional time-scoped authority evidence.\n---",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-ee92fa0ecd43267fdb5d208bf8d72eea1eebab87a555ff9c57edda1a75f5921d",
+      "planRoot": "sha256-f3d950a1f86b32815f25cc71922fdd417eac4e13ded505b014bb3b5a3f1d8949",
+      "receiptId": "qr_c85f2c925ebf413b86225f5e",
+      "resultRoot": "sha256-4566dbc8ddbb5b44aeb6601de7a1f865ef0fa63565419ad132c32995e17827fc",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "temporal-rights",
+      "match": "all",
+      "planRoot": "sha256-f3d950a1f86b32815f25cc71922fdd417eac4e13ded505b014bb3b5a3f1d8949",
+      "receiptId": "qr_c85f2c925ebf413b86225f5e",
+      "resultRoot": "sha256-4566dbc8ddbb5b44aeb6601de7a1f865ef0fa63565419ad132c32995e17827fc",
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "version": 1
+}

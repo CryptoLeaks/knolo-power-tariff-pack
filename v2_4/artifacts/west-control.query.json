@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 425,
+      "excerpt": "source: skills/west-control/SKILL.md\nlocator: lines 5-8\n\n# passport-temporal-rights-west-control\nRECORD {\"confirmed\":true,\"control\":\"verified\",\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"id\":\"west-control\",\"issued\":\"2026-12-30\",\"kind\":\"control\",\"operator\":\"west-host\",\"permit\":\"verified\",\"pool\":\"west\",\"revision\":1,\"until\":\"2027-02-01\"}\nSynthetic demonstration; rights status is not independent proof of real-world ownership.",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-a0c77603cd265be8894271c1d841dda6f0c5170e5914ed5cbd80ca0fec998d76",
+      "planRoot": "sha256-a671138487fbcc30ee5d7c628602820356462a9e9077f1f72bd21645927bff28",
+      "receiptId": "qr_9573c51d68284ebcb7eee138",
+      "resultRoot": "sha256-7686dfc73335680a5414bcc848c28a324118acd4a83d5d9bc01d19311144f64e",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    },
+    {
+      "end": 163,
+      "excerpt": "source: skills/west-control/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-temporal-rights-west-control\ndescription: Fictional time-scoped authority evidence.\n---",
+      "imageId": "temporal-rights",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-c5730a129fbdd32eb0265e7235f4faa745b83968d3c270fd48efb6c6c256d9ed",
+      "planRoot": "sha256-a671138487fbcc30ee5d7c628602820356462a9e9077f1f72bd21645927bff28",
+      "receiptId": "qr_9573c51d68284ebcb7eee138",
+      "resultRoot": "sha256-7686dfc73335680a5414bcc848c28a324118acd4a83d5d9bc01d19311144f64e",
+      "start": 0,
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "temporal-rights",
+      "match": "all",
+      "planRoot": "sha256-a671138487fbcc30ee5d7c628602820356462a9e9077f1f72bd21645927bff28",
+      "receiptId": "qr_9573c51d68284ebcb7eee138",
+      "resultRoot": "sha256-7686dfc73335680a5414bcc848c28a324118acd4a83d5d9bc01d19311144f64e",
+      "stateRoot": "sha256-16b63b8385dad638d9f60b201aa971a80622a43be332bc8ad5a99acc6cb43e4a"
+    }
+  ],
+  "version": 1
+}
