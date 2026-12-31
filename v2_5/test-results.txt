@@ -1,0 +1,18 @@
+test_billing_not_extrapolated (test_commercial.CommercialTests.test_billing_not_extrapolated) ... ok
+test_bound_scope_swap_revision_meter (test_commercial.CommercialTests.test_bound_scope_swap_revision_meter) ... ok
+test_budget_changes_decision_not_physics (test_commercial.CommercialTests.test_budget_changes_decision_not_physics) ... ok
+test_disjoint_days_not_envelope (test_commercial.CommercialTests.test_disjoint_days_not_envelope) ... ok
+test_exact_budget_boundary (test_commercial.CommercialTests.test_exact_budget_boundary) ... ok
+test_facility_meter (test_commercial.CommercialTests.test_facility_meter) ... ok
+test_fee_union_overlap (test_commercial.CommercialTests.test_fee_union_overlap) ... ok
+test_known_capacity_failure_not_cured_by_fee (test_commercial.CommercialTests.test_known_capacity_failure_not_cured_by_fee) ... ok
+test_lower_than_best_possible_reject (test_commercial.CommercialTests.test_lower_than_best_possible_reject) ... ok
+test_missing_price_and_invalid_budget (test_commercial.CommercialTests.test_missing_price_and_invalid_budget) ... ok
+test_oracle_300 (test_commercial.CommercialTests.test_oracle_300) ... ok
+test_verified_east_cheaper_pick (test_commercial.CommercialTests.test_verified_east_cheaper_pick) ... ok
+test_verified_under_budget (test_commercial.CommercialTests.test_verified_under_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 5.270s
+
+OK

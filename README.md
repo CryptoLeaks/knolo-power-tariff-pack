@@ -57,3 +57,7 @@ See [Power Passport 2.3](v2_3/README.md): physical feasibility does not establis
 ### Power Passport V2.4 — time-scoped rights and false-certainty correction
 
 [V2.4](v2_4/README.md) corrects a documented temporal error in V2.3: a firm utility cap or operating denial cannot be extrapolated outside its evidence window. Two false REJECT cases become HOLD, while known shortfalls and overlapping denials are still rejected. The separate fictional V5 pack has six additional verified/cited MCP receipts, with 600 independently assessed oracle cases and six exact decision examples. `bash v2_4/reproduce.sh` reruns the complete prior and new QA. No real eligibility, permission or purchasing authority is inferred.
+
+### Power Passport V2.5 — exact portfolio cash budget and fee scope
+
+[V2.5](v2_5/README.md) composes a separate synthetic commercial schedule V5 pack with capacity and time-scoped authority: full-load energy, meter boundary, one-time activation and distinct active-day fees. A $13,200 energy-only proxy becomes a $19,200 verified modeled commitment, so an $18,000 budget correctly yields HOLD; cheaper pending-rights options are not approved. Three new actual MCP receipts, independent exact-cost tests and adversarial claim rejection. Reproduce with `bash v2_5/reproduce.sh`. All previous release artifacts remain unchanged.

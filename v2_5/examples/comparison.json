@@ -1,0 +1,42 @@
+[
+  {
+    "case": "budget-gap",
+    "new_status": "HOLD",
+    "possible_priced_cost_usd": "10800",
+    "prior_capacity_rights": "REVIEW",
+    "prior_flat_energy_only_usd": "13200",
+    "verified_full_cost_usd": "19200"
+  },
+  {
+    "case": "verified-under-budget",
+    "new_status": "REVIEW",
+    "possible_priced_cost_usd": "10800",
+    "prior_capacity_rights": "REVIEW",
+    "prior_flat_energy_only_usd": "13200",
+    "verified_full_cost_usd": "19200"
+  },
+  {
+    "case": "all-over-budget",
+    "new_status": "REJECT",
+    "possible_priced_cost_usd": "10800",
+    "prior_capacity_rights": "REVIEW",
+    "prior_flat_energy_only_usd": "13200",
+    "verified_full_cost_usd": "19200"
+  },
+  {
+    "case": "facility-meter",
+    "new_status": "HOLD",
+    "possible_priced_cost_usd": "18560",
+    "prior_capacity_rights": "HOLD",
+    "prior_flat_energy_only_usd": null,
+    "verified_full_cost_usd": null
+  },
+  {
+    "case": "shared-daily-fee",
+    "new_status": "REVIEW",
+    "possible_priced_cost_usd": "19060",
+    "prior_capacity_rights": "REVIEW",
+    "prior_flat_energy_only_usd": "10560",
+    "verified_full_cost_usd": "19060"
+  }
+]

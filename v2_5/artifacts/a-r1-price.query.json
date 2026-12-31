@@ -1,0 +1,41 @@
+{
+  "hits": [
+    {
+      "end": 165,
+      "excerpt": "source: skills/a-r1-price/SKILL.md\nlocator: lines 1-4\n\n---\nname: passport-commercial-schedule-a-r1-price\ndescription: Fictional full-load offer pricing schedule.\n---",
+      "imageId": "commercial-schedule",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-7784191fe7561d15b272808282ee142e73c92164ea4281d2e7a0011b71a17550",
+      "planRoot": "sha256-7ca7238c380d23c852b05b934154223dc0196cc58edb4eb65e3131da115f0c58",
+      "receiptId": "qr_5f866811f34d428c93bdc611",
+      "resultRoot": "sha256-e210c843b86ef3c970cf7ae257bb782a7feb650ff38fcae02bc50b0576d3ec45",
+      "start": 0,
+      "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6"
+    },
+    {
+      "end": 615,
+      "excerpt": "source: skills/a-r1-price/SKILL.md\nlocator: lines 5-8\n\n# passport-commercial-schedule-a-r1-price\nRECORD {\"activation_usd\":\"8000\",\"active_day_usd\":\"0\",\"confirmed\":true,\"currency\":\"USD\",\"expires\":\"2027-01-08\",\"from\":\"2027-01-01\",\"id\":\"a-r1-price\",\"issued\":\"2026-12-30\",\"kind\":\"price\",\"meter\":\"facility\",\"offer\":\"a-r1\",\"offer_revision\":1,\"pool\":\"east\",\"pue\":\"1.10\",\"rate_usd_per_kwh\":\"0.04\",\"revision\":1,\"until\":\"2027-02-01\"}\nSynthetic contract scope: charge activation once per used offer, daily charge once for each active calendar day, full-load metered energy. No tax, currency conversion, or purchasing authority.",
+      "imageId": "commercial-schedule",
+      "kind": "chunk",
+      "match": "all",
+      "objectId": "sha256-be102a162a108e5522ae61589c45c388124e2dca906adbb637bad3517f68975c",
+      "planRoot": "sha256-7ca7238c380d23c852b05b934154223dc0196cc58edb4eb65e3131da115f0c58",
+      "receiptId": "qr_5f866811f34d428c93bdc611",
+      "resultRoot": "sha256-e210c843b86ef3c970cf7ae257bb782a7feb650ff38fcae02bc50b0576d3ec45",
+      "start": 0,
+      "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "commercial-schedule",
+      "match": "all",
+      "planRoot": "sha256-7ca7238c380d23c852b05b934154223dc0196cc58edb4eb65e3131da115f0c58",
+      "receiptId": "qr_5f866811f34d428c93bdc611",
+      "resultRoot": "sha256-e210c843b86ef3c970cf7ae257bb782a7feb650ff38fcae02bc50b0576d3ec45",
+      "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6"
+    }
+  ],
+  "version": 1
+}

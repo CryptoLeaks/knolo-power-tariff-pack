@@ -1,0 +1,87 @@
+{
+  "queries_verified": 3,
+  "receipts": [
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-377c58e9e3b27c668e4171855504f57f3d619ab31b4f2c5f9f1f602212e16792",
+        "pack": {
+          "byteSha256": "571dc87a64401f191433b140a292b88726230e71984f1ac673764353c016c09d",
+          "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "571dc87a64401f191433b140a292b88726230e71984f1ac673764353c016c09d",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_9f822e1c893342bf990b8ea3",
+        "redactedCaller": false,
+        "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-be102a162a108e5522ae61589c45c388124e2dca906adbb637bad3517f68975c",
+      "query": "passport-commercial-schedule-a-r1-price",
+      "receipt_sha256": "377c58e9e3b27c668e4171855504f57f3d619ab31b4f2c5f9f1f602212e16792",
+      "record_verified": true,
+      "slug": "a-r1-price"
+    },
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-20b2a14d442ff9e95f324a5f33f1c557ef8a47f36eac0273fe763463cad9e63b",
+        "pack": {
+          "byteSha256": "571dc87a64401f191433b140a292b88726230e71984f1ac673764353c016c09d",
+          "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "571dc87a64401f191433b140a292b88726230e71984f1ac673764353c016c09d",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_c9ef5fb494384005b1086139",
+        "redactedCaller": false,
+        "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-b3b6c8116dc2be95d7ec9e9bc5ab353f6618fdbc88bb288e05a1e6b65016b6da",
+      "query": "passport-commercial-schedule-b-r1-price",
+      "receipt_sha256": "20b2a14d442ff9e95f324a5f33f1c557ef8a47f36eac0273fe763463cad9e63b",
+      "record_verified": true,
+      "slug": "b-r1-price"
+    },
+    {
+      "fresh_cite": {
+        "bundleSha256": "sha256-e95b45c54a3fee8c48055535e0a5f3a2a001767a5b752ed77c581fd01fb8587b",
+        "pack": {
+          "byteSha256": "571dc87a64401f191433b140a292b88726230e71984f1ac673764353c016c09d",
+          "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6"
+        },
+        "version": "knolo-verified-answer-v1"
+      },
+      "fresh_verify": {
+        "byteSha256": "571dc87a64401f191433b140a292b88726230e71984f1ac673764353c016c09d",
+        "decision": "allow",
+        "integrity": "record-and-replay",
+        "ok": true,
+        "principal": "box:reader",
+        "receiptId": "qr_9efec762edc743db9293b831",
+        "redactedCaller": false,
+        "stateRoot": "sha256-a9b47392811ef0a272369e5e5e650c21ac75c497f0609b9745590526d7bb2de6",
+        "type": "openclaw-knolo-query-v1",
+        "version": "knolo-receipt-bundle-v1"
+      },
+      "object_id": "sha256-278636fd956e7b11c43a1925447b306514e8c8efb42734406a218beafcea6d25",
+      "query": "passport-commercial-schedule-c-r1-price",
+      "receipt_sha256": "e95b45c54a3fee8c48055535e0a5f3a2a001767a5b752ed77c581fd01fb8587b",
+      "record_verified": true,
+      "slug": "c-r1-price"
+    }
+  ],
+  "status": "PASS"
+}
